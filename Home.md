@@ -7,7 +7,7 @@ Imagine Board displays and organizes images to inspire the artists imagination. 
 * krz
 * ora
 * bmp
-* gif
+* gif - animation preview only
 * jpg
 * jpeg
 * png
@@ -18,7 +18,7 @@ Imagine Board displays and organizes images to inspire the artists imagination. 
 * xpm
 * tiff
 * psd
-* webp
+* webp - animation preview only
 * svg
 * svgz
 
