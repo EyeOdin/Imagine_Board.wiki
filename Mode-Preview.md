@@ -5,27 +5,22 @@ Preview mode is the Imagine Board main mode and it aims to display the image wit
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_anim_01.webp?raw=true)
 
 ## Display Interaction
-> **LMB x1** : Display filename
->
-> **LMB x2** : Change to Grid mode
+* **LMB x1** : Display filename
+* **LMB x2** : Change to Grid mode
 
-> **SHIFT + LMB** : Camera Pan
->
-> **SHIFT + RMB** : Camera Zoom
+* **SHIFT + LMB** : Camera Pan
+* **SHIFT + RMB** : Camera Zoom
 
-> **CTRL + LMB** : Pagination Single, tap on the top or bottom edge
->
-> **CTRL + LMB** : Pagination Stylus, press on center and drag horizontal or vertical (before drag does Camera Reset)
+* **CTRL + LMB** : Pagination Single, tap on the top or bottom edge
+* **CTRL + LMB** : Pagination Stylus, press on center and drag horizontal or vertical (before drag does Camera Reset)
 
-> **ALT + LMB** : Drag and drop file.
+* **ALT + LMB** : Drag and drop file.
 
-> **MMB** : Camera Pan, press and drag
->
-> **SHIFT + WHEEL** : Camera Zoom
->
-> **WHEEL** : Pagination Single
+* **MMB** : Camera Pan, press and drag
+* **SHIFT + WHEEL** : Camera Zoom
+* **WHEEL** : Pagination Single
 
-> **SHORTCUTS** : Pagination Single
+* **SHORTCUTS** : Pagination Single
 
 <br/>
 <br/>
