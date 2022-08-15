@@ -1,22 +1,45 @@
-This is the Imagine Boards default mode and is interchangeable with Grid mode.
+This is the Imagine Boards main mode and is interchangeable with Grid mode. Preview mode aims to display the image with the best resolution possible and readability.
+
+# Panel
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_001.png?raw=true)
 
-## Drag and Drop
-Drop a selection of files or even a folder to apply the active function to the selection. Imagine Board will display a triangle when dropping.
+
+## Batch Function>>
+Drag and drop a selection of files or even a folder into the panel to apply the active function to that selection. A triangle is displayed when a drop is detected.
 
 ## Context Menu
-* **Function>>** : Run function on current image
-* **Pin Reference** : Pin current image to reference
+* **Function>>** : Run active function on current image
+* **Pin Reference** : Pin current image to reference mode
 * **Random** : Select a random image from the current list
+* **Location** : Open file location inside the operating system
+* **Copy** : Copy the "File Name", "Path Directory" or "Path Full" string to the clipboard
+* **Pick Color** : Toggle on for LMB press to pick colors from the image
+> Requires a static image
+> * **View Greyscale** : Toggle on for a greyscale display
+> * **Flip Horizontal** : Toggle on to mirror the image horizontally
+> * **Flip Vertical** : Toggle on to mirror the image vertically
 
+> Requires a animated image
+> * **Export Current Frame** : 
+> * **Export All Frames** : 
+* **Clip Image** : 
+* **Rotate Image** : 
+* **New Document** : 
+> Requires a active document
+> * **Insert Layer** : 
+> * **Insert Reference** : 
 
-## User Operators
-> * **LMB x1** : Display filename
-> * **LMB x2** : Change to Grid mode
+## Special Notes
 
-> * **SHIFT + LMB** : Camera Pan
-> * **SHIFT + RMB** : Camera Zoom
+When picking colors Imagine Board will send the color to Pigment.O for color management. If Pigment.O is not present on the system it will be marked with "Pick Color [OFF]" and it will only work within the RGB color space which is enough for basic usage.
+
+## Interaction
+* **LMB x1** : Display filename
+* **LMB x2** : Change to Grid mode
+
+* **SHIFT + LMB** : Camera Pan
+* **SHIFT + RMB** : Camera Zoom
 
 > * **CTRL + LMB** : Pagination Single, tap on the top or bottom edge
 > * **CTRL + LMB** : Pagination Stylus, press on center and drag horizontal or vertical (before drag does Camera Reset)
@@ -28,3 +51,11 @@ Drop a selection of files or even a folder to apply the active function to the s
 > * **WHEEL** : Pagination Single
 
 > * **SHORTCUTS** : Pagination Single
+
+# User Interface
+
+* Progress Bar : None
+* Slider : move slider to select a image from the active list
+* Mode : select mode
+
+*
