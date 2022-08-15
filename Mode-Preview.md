@@ -6,7 +6,7 @@ Preview mode is the Imagine Board main mode and it aims to display the image wit
 
 
 ## Batch Function>>
-Drag and drop a selection of files or even a folder into the panel to apply the active function to that selection regardless of source. A triangle is displayed when a drop is detected. Read  for more information.
+Drag and drop a selection of files or even a folder into the panel to apply the active function to that selection regardless of source. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Function---) for more information.
 
 ## Context Menu
 * **Function>>** : Run active function on current image
