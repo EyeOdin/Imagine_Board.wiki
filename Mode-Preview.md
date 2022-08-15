@@ -62,12 +62,5 @@ When a image file with animation data is in display a small animation control bu
 * **Frame Forward** : When paused goes one frame forward
 
 ## Mode Icons
-* **Folder** : 
-* **Slide Show** : 
-
-## Default
-* Progress Bar : None
-* Slider : move slider to select a image from the active list
-* Mode : select mode
-
-*
+* **Folder** : LMB click to select the folder or RMB click to move up or down the folder tree
+* **Slide Show** : Creates a slideshow using the files on list, method ("linear" or "random") and time interval can be adjusted
