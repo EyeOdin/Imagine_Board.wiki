@@ -11,7 +11,7 @@ This is the Imagine Boards default mode and is interchangeable with Grid mode.
 > * **MMB** : Camera Pan, press and drag
 > * **SHIFT + WHEEL** : Camera Zoom
 
-> * **CTRL + LMB** : Pagination Single, tap on t> op or bottom edge
+> * **CTRL + LMB** : Pagination Single, tap on the top or bottom edge
 > * **CTRL + LMB** : Pagination Stylus, press on center and drag horizontal or vertical (before drag does Camera Reset)
 
-> * **ALT + LMB** : Drag and Drop>  file.
+> * **ALT + LMB** : Drag and Drop file.
