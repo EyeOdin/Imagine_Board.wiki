@@ -4,7 +4,7 @@ Preview mode is the Imagine Board main mode and it aims to display the image wit
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_001.png?raw=true)
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_anim_01.webp?raw=true)
 
-## Display Interaction
+# Display Interaction
 * **LMB x1** : Display filename
 * **LMB x2** : Change to Grid mode
 * **SHIFT + LMB** : Camera Pan
