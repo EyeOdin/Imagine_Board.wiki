@@ -17,3 +17,5 @@ REference
 
 > * **MMB** : Camera Pan
 > * **WHEEL** : Camera Zoom
+
+> * **SHORTCUTS** : Undo and redo
