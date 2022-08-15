@@ -14,7 +14,10 @@ Drag and drop a selection of files or even a folder into the panel to apply the 
 * **Random** : Select a random image from the current list
 * **Location** : Open file location inside the operating system
 * **Copy** : Copy the "File Name", "Path Directory" or "Path Full" string to the clipboard
-* **Pick Color** : Toggle on for LMB press to pick colors from the image
+
+> Requires Pigment.O
+> * **Pick Color** : Toggle on for LMB press to pick colors from the image
+
 > Requires a static image
 > * **View Greyscale** : Toggle on for a greyscale display
 > * **Flip Horizontal** : Toggle on to mirror the image horizontally
@@ -23,9 +26,11 @@ Drag and drop a selection of files or even a folder into the panel to apply the 
 > Requires a animated image
 > * **Export Current Frame** : The frame currently in display will be exported and saved next to the source file
 > * **Export All Frames** : All frames will be exported and saved next to the source file
+
 * **Clip Image** : Creates a section to clip when using "Insert Layer", "Insert Reference" or "Pin Reference"
 * **Rotate Image** : Rotates a images and saves right after to disk
 * **New Document** : Opens image as a new document
+
 > Requires a active document
 > * **Insert Layer** : Inserts image as a new layer on canvas and is affected by clip
 > * **Insert Reference** : Inserts image as a new reference on canvas and is affected by clip
