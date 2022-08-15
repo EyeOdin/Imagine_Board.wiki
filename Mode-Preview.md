@@ -1,4 +1,4 @@
-# Panel
+## Panel Preview
 Preview mode is the Imagine Board main mode and it aims to display the image with the best resolution possible and readability. Preview mode is interchangeable with Grid mode as both display the same list at the same time. Preview is able to display animated image files.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_001.png?raw=true)
