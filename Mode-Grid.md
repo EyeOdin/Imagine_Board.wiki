@@ -6,6 +6,7 @@ Grid
 > * **LMB x1** : Display filename
 > * **LMB x2** : Change to Preview Mode
 
+> * **WHEEL** : Pagination Single
 > * **CTRL + LMB** : Pagination Single, tap on the top or bottom edge
 > * **CTRL + LMB** : Pagination Stylus, tap on center and drag horizontal or vertical
 
