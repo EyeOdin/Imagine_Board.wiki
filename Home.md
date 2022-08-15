@@ -10,7 +10,7 @@ On the first boot the plugin will not display anything because it is not connect
 ## User Interface
 * **Progress Bar** : Cache thread progress (grid)
 * **Slider** : Move handle to select a image from the active list (preview and grid)
-* **Mode Index** : select mode between "Preview", "Grid" and "Reference"
+* **Mode Index** : Select mode between "Preview", "Grid" and "Reference"
 * **Mode Icons** : Options available to a given mode
 * **Search** : Filter results by using keywords and those after "not" will exclude from the results (preview and grid)
 * **Number** : Current image index on the list (preview and grid)
