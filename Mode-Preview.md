@@ -5,12 +5,12 @@ Preview mode is the Imagine Board main mode and it aims to display the image wit
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_anim_01.webp?raw=true)
 
 
-### Batch Function>>
-Drag and drop a selection of files or even a folder into the panel to apply the active function to that selection. A triangle is displayed when a drop is detected.
+## Batch Function>>
+Drag and drop a selection of files or even a folder into the panel to apply the active function to that selection regardless of source. A triangle is displayed when a drop is detected.
 
-### Context Menu
+## Context Menu
 * **Function>>** : Run active function on current image
-* **Pin Reference** : Pin current image to reference mode
+* **Pin Reference** : Pin current image to reference mode and is affected by clip
 * **Random** : Select a random image from the current list
 * **Location** : Open file location inside the operating system
 * **Copy** : Copy the "File Name", "Path Directory" or "Path Full" string to the clipboard
@@ -21,16 +21,16 @@ Drag and drop a selection of files or even a folder into the panel to apply the 
 > * **Flip Vertical** : Toggle on to mirror the image vertically
 
 > Requires a animated image
-> * **Export Current Frame** : 
-> * **Export All Frames** : 
-* **Clip Image** : 
-* **Rotate Image** : 
-* **New Document** : 
+> * **Export Current Frame** : The frame currently in display will be exported and saved next to the source file
+> * **Export All Frames** : All frames will be exported and saved next to the source file
+* **Clip Image** : Creates a shallow highlight of the section to clip when using "Insert Layer", "Insert Reference" or "Pin Reference"
+* **Rotate Image** : Rotates a images and saves right after to disk
+* **New Document** : Opens image as a new document
 > Requires a active document
-> * **Insert Layer** : 
-> * **Insert Reference** : 
+> * **Insert Layer** : Inserts image as a new layer on canvas and is affected by clip
+> * **Insert Reference** : Inserts image as a new reference on canvas and is affected by clip
 
-## Special Notes
+# Special Notes
 
 When picking colors Imagine Board will send the color to Pigment.O for color management. If Pigment.O is not present on the system it will be marked with "Pick Color [OFF]" and it will only work within the RGB color space which is enough for basic usage.
 
