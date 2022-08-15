@@ -9,6 +9,8 @@ Preview mode is the Imagine Board main mode and it aims to display the image wit
 Drag and drop a selection of files or even a folder into the panel to apply the active function to that selection regardless of source. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Function---) for more information.
 
 ## Context Menu
+Right click on the panel to access the following options
+
 * **Function>>** : Run active function on current image
 * **Pin Reference** : Pin current image to reference mode and is affected by clip
 * **Random** : Select a random image from the current list
@@ -36,10 +38,9 @@ Drag and drop a selection of files or even a folder into the panel to apply the 
 > * **Insert Reference** : Inserts image as a new reference on canvas and is affected by clip
 
 ### Context Notes
-
 When picking colors Imagine Board will send the color to Pigment.O for color management. If Pigment.O is not present on the system it will be marked with "Pick Color [OFF]" and it will only work within the RGB color space which is enough for basic usage.
 
-## Interaction
+## Display Interaction
 > * **LMB x1** : Display filename
 > * **LMB x2** : Change to Grid mode
 
