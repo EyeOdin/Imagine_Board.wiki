@@ -1,13 +1,15 @@
-Imagine Board displays and organizes images to inspire the artists imagination. It has three main modes "Preview" , "Grid" and "Reference" that can be changed using the mode button at the bottom left of the UI.
+Imagine Board displays and organizes images to inspire the artists imagination. It has three main modes "Preview" , "Grid" and "Reference".
 
-## Default Boot
+# Default Boot
 On the first boot the plugin will not display anything because it is not connected to anything so it will look empty.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_boot_preview.png?raw=true)
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_boot_grid.png?raw=true)
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_boot_reference.png?raw=true)
 
-## User Interface
+<br/>
+
+# User Interface
 * **Progress Bar** : Cache thread progress (grid)
 * **Slider** : Move handle to select a image from the active list (preview and grid)
 * **Mode Index** : Select mode between "Preview", "Grid" and "Reference"
@@ -16,7 +18,9 @@ On the first boot the plugin will not display anything because it is not connect
 * **Number** : Current image index on the list (preview and grid)
 * **Settings** : Open Settings
 
-## File Format Compatibility
+<br/>
+
+## Supported Formats
 * kra
 * krz
 * ora
@@ -35,6 +39,3 @@ On the first boot the plugin will not display anything because it is not connect
 * webp - animation preview only
 * svg
 * svgz
-
-
-
