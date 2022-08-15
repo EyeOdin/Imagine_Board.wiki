@@ -52,9 +52,9 @@ When picking colors Imagine Board will send the color to Pigment.O for color man
 
 > * **SHORTCUTS** : Pagination Single
 
-# User Interface
+***
 
-## Animation
+## Animation Interface
 When a image file with animation data is in display a small animation control buttons pops up into display.
 * **Frame Display** : Displays current and total amount of frames
 * **Frame Back** : When paused goes one frame back
