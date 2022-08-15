@@ -1,8 +1,8 @@
-This is the Imagine Boards main mode and is interchangeable with Grid mode. Preview mode aims to display the image with the best resolution possible and readability.
-
 # Panel
+Preview mode is the Imagine Board main mode and it aims to display the image with the best resolution possible and readability. Preview mode is interchangeable with Grid mode as both display the same list at the same time. Preview is able to display animated files.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_001.png?raw=true)
+![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_anim_01.webp?raw=true)
 
 
 ## Batch Function>>
@@ -54,6 +54,18 @@ When picking colors Imagine Board will send the color to Pigment.O for color man
 
 # User Interface
 
+## Animation
+When a image file with animation data is in display a small animation control buttons pops up into display.
+* **Frame Display** : Displays current and total amount of frames
+* **Frame Back** : When paused goes one frame back
+* **Play/Pause** : Plays and pauses the animation
+* **Frame Forward** : When paused goes one frame forward
+
+## Mode Icons
+* **Folder** : 
+* **Slide Show** : 
+
+## Default
 * Progress Bar : None
 * Slider : move slider to select a image from the active list
 * Mode : select mode
