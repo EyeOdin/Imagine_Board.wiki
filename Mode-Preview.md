@@ -4,9 +4,23 @@ Preview mode is the Imagine Board main mode and it aims to display the image wit
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_001.png?raw=true)
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_anim_01.webp?raw=true)
 
+## Display Interaction
+> * **LMB x1** : Display filename
+> * **LMB x2** : Change to Grid mode
 
-## Batch Function>>
-Drag and drop a selection of files or even a folder into the panel to apply the active function to that selection regardless of source. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Function---) for more information.
+> * **SHIFT + LMB** : Camera Pan
+> * **SHIFT + RMB** : Camera Zoom
+
+> * **CTRL + LMB** : Pagination Single, tap on the top or bottom edge
+> * **CTRL + LMB** : Pagination Stylus, press on center and drag horizontal or vertical (before drag does Camera Reset)
+
+> * **ALT + LMB** : Drag and drop file.
+
+> * **MMB** : Camera Pan, press and drag
+> * **SHIFT + WHEEL** : Camera Zoom
+> * **WHEEL** : Pagination Single
+
+> * **SHORTCUTS** : Pagination Single
 
 ## Context Menu
 Right click on the panel to access the following options
@@ -40,33 +54,17 @@ Right click on the panel to access the following options
 ### Context Notes
 When picking colors Imagine Board will send the color to Pigment.O for color management. If Pigment.O is not present on the system it will be marked with "Pick Color [OFF]" and it will only work within the RGB color space which is enough for basic usage.
 
-## Display Interaction
-> * **LMB x1** : Display filename
-> * **LMB x2** : Change to Grid mode
-
-> * **SHIFT + LMB** : Camera Pan
-> * **SHIFT + RMB** : Camera Zoom
-
-> * **CTRL + LMB** : Pagination Single, tap on the top or bottom edge
-> * **CTRL + LMB** : Pagination Stylus, press on center and drag horizontal or vertical (before drag does Camera Reset)
-
-> * **ALT + LMB** : Drag and drop file.
-
-> * **MMB** : Camera Pan, press and drag
-> * **SHIFT + WHEEL** : Camera Zoom
-> * **WHEEL** : Pagination Single
-
-> * **SHORTCUTS** : Pagination Single
-
-***
+## Batch Function>>
+Drag and drop a selection of files or even a folder into the panel to apply the active function to that selection regardless of source. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Function---) for more information.
 
 ## Animation Interface
-When a image file with animation data is in display a small animation control buttons pops up into display.
+When a image with animation is in display a small animation user interface pops up
 * **Frame Display** : Displays current and total amount of frames
 * **Frame Back** : When paused goes one frame back
 * **Play/Pause** : Plays and pauses the animation
 * **Frame Forward** : When paused goes one frame forward
 
 ## Mode Icons
+Preview mode options
 * **Folder** : LMB click to select the folder or RMB click to move up or down the folder tree
 * **Slide Show** : Creates a slideshow using the files on list, method ("linear" or "random") and time interval can be adjusted
