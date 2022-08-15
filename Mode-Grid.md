@@ -12,3 +12,5 @@ Grid
 > * **ALT + LMB** : Drag and drop file
 
 > * **WHEEL** : Pagination Single
+
+> * **SHORTCUTS** : Pagination Single
