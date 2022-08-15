@@ -1,4 +1,4 @@
-## Panel
+# Panel
 Preview mode is the Imagine Board main mode and it aims to display the image with the best resolution possible and readability. Preview mode is interchangeable with Grid mode as both display the same list at the same time. Preview is able to display animated image files.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_001.png?raw=true)
@@ -7,7 +7,7 @@ Preview mode is the Imagine Board main mode and it aims to display the image wit
 <br/>
 <br/>
 
-## Display Interaction
+# Display Interaction
 > **LMB x1** : Display filename
 >
 > **LMB x2** : Change to Grid mode
@@ -33,7 +33,7 @@ Preview mode is the Imagine Board main mode and it aims to display the image wit
 <br/>
 <br/>
 
-## Context Menu
+# Context Menu
 Right click on the panel to access the following options
 
 * **Function>>** : Run active function on current image
@@ -62,19 +62,19 @@ Right click on the panel to access the following options
 > * **Insert Layer** : Inserts image as a new layer on canvas and is affected by clip
 > * **Insert Reference** : Inserts image as a new reference on canvas and is affected by clip
 
-### Context Notes
+## Context Notes
 When picking colors Imagine Board will send the color to Pigment.O for color management. If Pigment.O is not present on the system it will be marked with "Pick Color [OFF]" and it will only work within the RGB color space which is enough for basic usage.
 
 <br/>
 <br/>
 
-## Batch Function>>
+# Batch Function>>
 Drag and drop a selection of files or even a folder into the panel to apply the active function to that selection regardless of source. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Function---) for more information.
 
 <br/>
 <br/>
 
-## Animation Interface
+# Animation Interface
 When a image with animation is in display a small animation user interface pops up
 * **Frame Display** : Displays current and total amount of frames
 * **Frame Back** : When paused goes one frame back
@@ -84,7 +84,7 @@ When a image with animation is in display a small animation user interface pops 
 <br/>
 <br/>
 
-## Mode Icons
+# Mode Icons
 Preview mode options
 * **Folder** : LMB click to select the folder or RMB click to move up or down the folder tree
 * **Slide Show** : Creates a slideshow using the files on list, method ("linear" or "random") and time interval can be adjusted
