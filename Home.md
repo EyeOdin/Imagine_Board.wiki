@@ -8,13 +8,13 @@ On the first boot the plugin will not display anything because it is not connect
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_boot_reference.png?raw=true)
 
 ## User Interface
-* **Progress Bar** : Cache thread progress
-* **Slider** : Move handle to select a image from the active list
-* **Mode Index** : select mode between "Preview", "Grid" and "Reference"
-* **Mode Icons** : Options available to a given mode
-* **Search** : Filter results by using keywords and those after "not" will exclude from the results
-* **Number** : Current image index on the list
-* **Settings** : Open Settings
+* **[ ][o][ ] Progress Bar** : Cache thread progress
+* **[o][o][ ] Slider** : Move handle to select a image from the active list
+* **[o][o][o] Mode Index** : select mode between "Preview", "Grid" and "Reference"
+* **[o][o][o] Mode Icons** : Options available to a given mode
+* **[o][o][ ] Search** : Filter results by using keywords and those after "not" will exclude from the results
+* **[o][o][ ] Number** : Current image index on the list
+* **[o][o][o] Settings** : Open Settings
 
 ## File Format Compatibility
 * kra
