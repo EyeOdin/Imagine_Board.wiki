@@ -17,4 +17,5 @@ This is the Imagine Boards default mode and is interchangeable with Grid mode.
 > * **MMB** : Camera Pan, press and drag
 > * **SHIFT + WHEEL** : Camera Zoom
 > * **WHEEL** : Pagination Single
+
 > * **SHORTCUTS** : Pagination Single
