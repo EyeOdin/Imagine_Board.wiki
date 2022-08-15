@@ -4,6 +4,9 @@ Preview mode is the Imagine Board main mode and it aims to display the image wit
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_001.png?raw=true)
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_anim_01.webp?raw=true)
 
+<br/>
+<br/>
+
 ## Display Interaction
 > **LMB x1** : Display filename
 >
@@ -26,6 +29,9 @@ Preview mode is the Imagine Board main mode and it aims to display the image wit
 > **WHEEL** : Pagination Single
 
 > **SHORTCUTS** : Pagination Single
+
+<br/>
+<br/>
 
 ## Context Menu
 Right click on the panel to access the following options
@@ -59,8 +65,14 @@ Right click on the panel to access the following options
 ### Context Notes
 When picking colors Imagine Board will send the color to Pigment.O for color management. If Pigment.O is not present on the system it will be marked with "Pick Color [OFF]" and it will only work within the RGB color space which is enough for basic usage.
 
+<br/>
+<br/>
+
 ## Batch Function>>
 Drag and drop a selection of files or even a folder into the panel to apply the active function to that selection regardless of source. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Function---) for more information.
+
+<br/>
+<br/>
 
 ## Animation Interface
 When a image with animation is in display a small animation user interface pops up
@@ -68,6 +80,9 @@ When a image with animation is in display a small animation user interface pops 
 * **Frame Back** : When paused goes one frame back
 * **Play/Pause** : Plays and pauses the animation
 * **Frame Forward** : When paused goes one frame forward
+
+<br/>
+<br/>
 
 ## Mode Icons
 Preview mode options
