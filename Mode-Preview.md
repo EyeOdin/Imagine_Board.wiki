@@ -23,14 +23,14 @@ Drag and drop a selection of files or even a folder into the panel to apply the 
 > Requires a animated image
 > * **Export Current Frame** : The frame currently in display will be exported and saved next to the source file
 > * **Export All Frames** : All frames will be exported and saved next to the source file
-* **Clip Image** : Creates a shallow highlight of the section to clip when using "Insert Layer", "Insert Reference" or "Pin Reference"
+* **Clip Image** : Creates a section to clip when using "Insert Layer", "Insert Reference" or "Pin Reference"
 * **Rotate Image** : Rotates a images and saves right after to disk
 * **New Document** : Opens image as a new document
 > Requires a active document
 > * **Insert Layer** : Inserts image as a new layer on canvas and is affected by clip
 > * **Insert Reference** : Inserts image as a new reference on canvas and is affected by clip
 
-# Special Notes
+### Context Notes
 
 When picking colors Imagine Board will send the color to Pigment.O for color management. If Pigment.O is not present on the system it will be marked with "Pick Color [OFF]" and it will only work within the RGB color space which is enough for basic usage.
 
