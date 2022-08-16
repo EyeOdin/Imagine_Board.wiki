@@ -1,5 +1,5 @@
 # Settings
-Function>> aims to quickly organize image folders. Uses preset operations with an established naming convention intended for filtering.
+Function>> aims to quickly organize image folders for the purpose of filtering.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_007.png?raw=true)
 
@@ -8,7 +8,7 @@ Function>> aims to quickly organize image folders. Uses preset operations with a
 
 # UI Elements
 * **Filename** : Name of the file
-* **Operation** : Input operation to run
+* **Operation** : Input preset operation to run
 * **String** : Input keywords on the box and then highlight select the strings to be used on the operation
 * **Number** : Input starting counter number to be used on the operation
 * **Path Run** : Set a valid file/folder path to run function
