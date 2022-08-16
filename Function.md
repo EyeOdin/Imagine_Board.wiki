@@ -29,11 +29,6 @@ Function>> aims to quickly organize image folders. Uses preset operations with a
 * **Search Null** : Searches Null files that are visually broken and **NULL** keyword is set in brackets
 * **Search Copy** : Searches Copy files that are visually identical and **COPY** keyword is set in brackets
 
-## Operation Save Notes
-* Possible to drag and drop images from the web browser
-* Use a Text Path and Display Directory to copy files from one folder to another
-* Use Context menu to duplicate files on the same folder.
-
 # How to Run a Function>>
 Select the settings of the function you want to run (operation, strings and number) then do one of the following
 * Context menu of a image and select "Function>>"
