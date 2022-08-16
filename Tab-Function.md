@@ -18,7 +18,7 @@ Function>> tab aims to quickly organize image folders for the purpose of filteri
 * **Path Run** : Set a valid file/folder path to run function
 * **Progress Bar** : Function progress bar
 
-# Operations
+## Operations
 * **>>** : None
 * **Key Add** : Add keywords to the filename in brackets
 * **Key Replace** : Replace all keywords from the filename in brackets
