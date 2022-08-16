@@ -3,8 +3,12 @@ Function>> tab aims to quickly organize image folders for the purpose of filteri
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_007.png?raw=true)
 
+<br/>
+
 # Naming Convention
 `Basename [ key1 key2 ... ].extension`
+
+<br/>
 
 # UI Elements
 * **Filename** : Name of the file
@@ -28,6 +32,8 @@ Function>> tab aims to quickly organize image folders for the purpose of filteri
 * **Save Order** : Saves files basename in numerical order to the panel display directory
 * **Search Null** : Searches Null files that are visually broken and **NULL** keyword is set in brackets
 * **Search Copy** : Searches Copy files that are visually identical and **COPY** keyword is set in brackets
+
+<br/>
 
 # How to Run a Function>>
 Select the settings of the function you want to run (operation, strings and number) then do one of the following
