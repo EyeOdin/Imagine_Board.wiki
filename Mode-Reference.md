@@ -15,6 +15,8 @@ Reference mode aims to hold a set of pins from various sources composed into a c
 * **WHEEL** : Camera Zoom
 * **SHORTCUTS** : Undo and redo
 
+![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_pin_transforms.webp?raw=true)
+
 # Pixmap Transform
 Each pin are composed by nodes that become blue when used
 * **Empty** : Move
