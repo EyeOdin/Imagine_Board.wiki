@@ -35,13 +35,13 @@ Right click on the panel to access the following options
 > * **View Greyscale** : Toggle on for a greyscale display
 > * **Flip Horizontal** : Toggle on to mirror the image horizontally
 > * **Flip Vertical** : Toggle on to mirror the image vertically
+> * **Clip Image** : Creates a section to clip when using "Insert Layer", "Insert Reference" or "Pin Reference"
+> * **Rotate Image** : Rotates a images and saves right after to disk
 
 > Requires a animated image
 > * **Export Current Frame** : The frame currently in display will be exported and saved next to the source file
 > * **Export All Frames** : All frames will be exported and saved next to the source file
 
-* **Clip Image** : Creates a section to clip when using "Insert Layer", "Insert Reference" or "Pin Reference"
-* **Rotate Image** : Rotates a images and saves right after to disk
 * **New Document** : Opens image as a new document
 
 > Requires a active document
