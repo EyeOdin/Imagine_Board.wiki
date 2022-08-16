@@ -1,16 +1,38 @@
-Grid
+# Panel
+Grid mode aims to display a set of images in grid fashion. Grid mode is interchangeable with Preview mode as both display the same list at the same time.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_002.png?raw=true)
 
-## Operators
-> * **LMB x1** : Display filename
-> * **LMB x2** : Change to Preview Mode
+# Display Interaction
+* **LMB x1** : Display filename
+* **LMB x2** : Change to Preview Mode
+* **CTRL + LMB** : Pagination Single, tap on the top or bottom edge
+* **CTRL + LMB** : Pagination Stylus, tap on center and drag horizontal or vertical
+* **ALT + LMB** : Drag and drop file
+* **WHEEL** : Pagination Single
+* **SHORTCUTS** : Pagination Single
 
-> * **CTRL + LMB** : Pagination Single, tap on the top or bottom edge
-> * **CTRL + LMB** : Pagination Stylus, tap on center and drag horizontal or vertical
+<br/>
 
-> * **ALT + LMB** : Drag and drop file
+# Context Menu
+Right click on the panel to access the following options
 
-> * **WHEEL** : Pagination Single
+* **Function>>** : Run active function on current image
+* **Pin Reference** : Pin current image to reference mode and is affected by clip
+* **New Document** : Opens image as a new document
+* **Insert Layer** : Inserts image as a new layer on canvas and is affected by clip
+* **Insert Reference** : Inserts image as a new reference on canvas and is affected by clip
 
-> * **SHORTCUTS** : Pagination Single
+<br/>
+
+# Batch Function>>
+Drag and drop a selection of files or even a folder into the panel to apply the active function to that selection regardless of source. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Function---) for more information.
+
+<br/>
+
+# Mode Icons
+Grid mode options
+* **Folder** : LMB click to select the folder or RMB click to move up or down the folder tree
+* **Thread Cache** : Run thread to pre cache images on the list to allow faster browsing
+
+<br/>
