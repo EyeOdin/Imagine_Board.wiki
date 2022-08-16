@@ -20,8 +20,10 @@ Right click on the panel to access the following options
 * **Function>>** : Run active function on current image
 * **Pin Reference** : Pin current image to reference mode and is affected by clip
 * **New Document** : Opens image as a new document
-* **Insert Layer** : Inserts image as a new layer on canvas and is affected by clip
-* **Insert Reference** : Inserts image as a new reference on canvas and is affected by clip
+
+> Requires a active document
+> * **Insert Layer** : Inserts image as a new layer on canvas and is affected by clip
+> * **Insert Reference** : Inserts image as a new reference on canvas and is affected by clip
 
 <br/>
 
@@ -33,6 +35,6 @@ Drag and drop a selection of files or even a folder into the panel to apply the 
 # Mode Icons
 Grid mode options
 * **Folder** : LMB click to select the folder or RMB click to move up or down the folder tree
-* **Thread Cache** : Run thread to pre cache images on the list to allow faster browsing
+* **Thread Cache** : Run thread to pre-cache images on the list to allow faster browsing
 
 <br/>
