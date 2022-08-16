@@ -15,12 +15,12 @@ Reference mode aims to hold a set of pins from various sources composed into a c
 * **WHEEL** : Camera Zoom
 * **SHORTCUTS** : Undo and redo
 
-## Pixmap Transform
+# Pixmap Transform
 Each pin are composed by nodes that become blue when used
 * **Empty** : Move
-* **Node[1,3,7,9]** : Scale (snaps with mouse near node)
-* **Node[5]** : Rotate
-* **Node[2,4,6,8]** : Clip (no snapping)
+* **Node Corner** : Scale (snaps with mouse near node)
+* **Node Center** : Rotate
+* **Node Edge** : Clip (no snapping)
 
 <br/>
 
