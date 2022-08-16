@@ -1,5 +1,5 @@
 # Settings
-Function>> aims to quickly organize image folders for the purpose of filtering using a standard naming convention.
+Function>> tab aims to quickly organize image folders for the purpose of filtering using a standard naming convention.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_007.png?raw=true)
 
