@@ -1,6 +1,6 @@
-Imagine Board displays and organizes images to inspire the artists imagination. It has three main modes "Preview" , "Grid" and "Reference".
+Imagine Board displays and organizes images to inspire the artists imagination. It has three main modes [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview), [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) and [Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode-Reference).
 
-# Default Boot
+# Default State
 On the first boot the plugin will not display anything because it is not connected to anything so it will look empty.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_boot_preview.png?raw=true)
@@ -12,7 +12,7 @@ On the first boot the plugin will not display anything because it is not connect
 # User Interface
 * **Progress Bar** : Cache thread progress (grid)
 * **Slider** : Move handle to select a image from the active list (preview and grid)
-* **Mode Index** : Select mode between "Preview", "Grid" and "Reference"
+* **Mode Index** : Select mode between [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview), [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) and [Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode-Reference).
 * **Mode Icons** : Options available to a given mode
 * **Search** : Filter results by using keywords and those after "not" will exclude from the results (preview and grid)
 * **Number** : Current image index on the list (preview and grid)
@@ -21,21 +21,4 @@ On the first boot the plugin will not display anything because it is not connect
 <br/>
 
 ## Supported Formats
-* kra
-* krz
-* ora
-* bmp
-* gif - animation preview only
-* jpg
-* jpeg
-* png
-* pbm
-* pgm
-* ppm
-* xbm
-* xpm
-* tiff
-* psd
-* webp - animation preview only
-* svg
-* svgz
+kra, krz, ora, bmp, gif (preview), jpg, jpeg, png, pbm, pgm, ppm, xbm, xpm, tiff, psd, webp (preview), svg, svgz
