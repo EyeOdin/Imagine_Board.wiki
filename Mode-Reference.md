@@ -27,28 +27,25 @@ Each pin are composed by nodes that become blue when used
 # Context Menu
 Right click on the panel to access options relative to the element clicked
 
-## Context Pin
-* **Zoom** : Amplify display
-* **Greyscale** : Toggle greyscale display
-* **Flip Horizontal** : Toggle flip horizontal display
-* **Flip Vertical** : Toggle flip vertical display
-* **New Path** : Assign a new file path
-* **Delete** : Remove from the board
-
-## Context Selection
-* **Pack Line** : None
-* **Pack Column** : None
-* **Pack Optimized** : None
-* **Delete** : Remove selection from the board
-
-## Context Board
-* **Rebase** : Refresh all elements
-* **KRA Load** : Load board from KRA file
-* **KRA Save** : Allow to save board to KRA file
-* **Delete** : Clear board
-
-## Context Zoom
-* **Close** : Amplify display close
+> ## Pin
+> * **Zoom** : Amplify display
+> * **Greyscale** : Toggle greyscale display
+> * **Flip Horizontal** : Toggle flip horizontal display
+> * **Flip Vertical** : Toggle flip vertical display
+> * **New Path** : Assign a new file path
+> * **Delete** : Remove from the board
+> ## Selection
+> * **Pack Line** : None
+> * **Pack Column** : None
+> * **Pack Optimized** : None
+> * **Delete** : Remove selection from the board
+> ## Board
+> * **Rebase** : Refresh all elements
+> * **KRA Load** : Load board from KRA file
+> * **KRA Save** : Allow to save board to KRA file
+> * **Delete** : Clear board
+> ## Zoom
+> * **Close** : Amplify display close
 
 <br/>
 
