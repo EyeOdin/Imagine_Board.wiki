@@ -1,5 +1,5 @@
 # Settings
-Function>> aims to quickly organize image folders. Using preset operations with an established naming convention intended for filtering.
+Function>> aims to quickly organize image folders. Uses preset operations with an established naming convention intended for filtering.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_007.png?raw=true)
 
@@ -38,4 +38,4 @@ Function>> aims to quickly organize image folders. Using preset operations with 
 Select the settings of the function you want to run (operation, strings and number) then do one of the following
 * Context menu of a image and select "Function>>"
 * Drag and Drop a set of files/folder into the "Preview" or "Grid" panel.
-* Input a valid path to "Path Location" and press "Path Run"
+* Set a valid path to "Path Location" and press "Path Run"
