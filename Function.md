@@ -1,5 +1,5 @@
 # Settings
-Function>> aims to quickly organize image folders for the purpose of filtering.
+Function>> aims to quickly organize image folders for the purpose of filtering using a standard naming convention.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_007.png?raw=true)
 
@@ -18,14 +18,14 @@ Function>> aims to quickly organize image folders for the purpose of filtering.
 * **>>** : None
 * **Key Add** : Add keywords to the filename in brackets
 * **Key Replace** : Replace all keywords from the filename in brackets
-* **Key Remove** : Remove keyword from the filename in brackets
+* **Key Remove** : Remove keywords from the filename in brackets
 * **Key Clean** : Clean all keywords from the filename in brackets
 * **Key Populate** : Populate string list with keywords in brackets
-* **Rename Order** : Rename files in numerical order
-* **Rename Age** : Renames files in chronological order
-* **Rename Random** : Rename files in random order
-* **Save Original** : Saves file with original name to the panel display directory
-* **Save Order** : Saves files in numerical order to the panel display directory
+* **Rename Order** : Rename files basename in numerical order
+* **Rename Age** : Renames files basename in chronological order
+* **Rename Random** : Rename files basename in random order
+* **Save Original** : Saves files original basename to the panel display directory
+* **Save Order** : Saves files basename in numerical order to the panel display directory
 * **Search Null** : Searches Null files that are visually broken and **NULL** keyword is set in brackets
 * **Search Copy** : Searches Copy files that are visually identical and **COPY** keyword is set in brackets
 
