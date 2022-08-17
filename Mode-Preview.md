@@ -70,6 +70,13 @@ When a image with animation is in display a small animation user interface pops 
 # Mode Icons
 Preview mode options
 * **Folder** : LMB click to select the folder or RMB click to move up or down the folder tree
-* **Slide Show** : Creates a slideshow using the files on list, method ("linear" or "random") and time interval can be adjusted
+* **Slide Show** : Creates a slideshow using the files on list
+
+<br/>
+
+# Settings
+User adjusted options
+* **Slideshow Method** : "Linear" uses the list order, while "Random" creates a random order with no repetition, until they loop for a new cycle
+* **Slideshow Interval** : Time spend on each image measured in hh:mm:ss
 
 <br/>
