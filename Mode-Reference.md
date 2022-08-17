@@ -2,6 +2,7 @@
 Reference mode aims to hold a set of pins from various sources composed into a custom board. Reference mode boards can be saved to Krita save files.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_003.png?raw=true)
+![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_pin_transforms.webp?raw=true)
 
 # Display Interaction
 * **LMB x1** : Active select or drag for box select
@@ -14,8 +15,6 @@ Reference mode aims to hold a set of pins from various sources composed into a c
 * **MMB** : Camera Pan
 * **WHEEL** : Camera Zoom
 * **SHORTCUTS** : Undo and redo
-
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_pin_transforms.webp?raw=true)
 
 # Pixmap Transform
 Each pin are composed by nodes that become blue when used
@@ -63,5 +62,13 @@ Drag and drop a selection of files into the panel to hold them as a pinned refer
 Reference mode options
 * **Undo** : Undo camera/pixmap transformation from history
 * **Redo** : Redo camera/pixmap transformation from history
+
+<br/>
+
+# Settings
+User adjusted options
+* **Import Original Size** : Image original resolution for the imports
+* **Import Limit** : Image imports cannot surpass a limit size
+* **Undo Size** : Number of steps allowed for the reference transformation history
 
 <br/>
