@@ -76,7 +76,7 @@ Preview mode options
 
 # Settings
 User adjusted options
-* **Slideshow Method** : "Linear" uses the list order, while "Random" creates a random order with no repetition, until they loop for a new cycle
+* **Slideshow Method** : "Linear" uses the list order, while "Random" creates a random order with no repetition
 * **Slideshow Interval** : Time spend on each image measured in hh:mm:ss
 
 <br/>
