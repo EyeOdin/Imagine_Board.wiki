@@ -20,5 +20,13 @@ On the first boot the plugin will not display anything because it is not connect
 
 <br/>
 
+# Settings
+* **Display** : Options on how to display images
+* **Sync** : Active Folder and Files being synced with have a icon, while those not will have a dot icon
+* **Information** : Active document XML information
+* **Function>>** : Batch operations on Folder or Files with the intent to organize
+
+<br/>
+
 ## Supported Formats
 kra, krz, ora, bmp, gif (preview), jpg, jpeg, png, pbm, pgm, ppm, xbm, xpm, tiff, psd, webp (preview), svg, svgz
