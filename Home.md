@@ -23,8 +23,8 @@ On the first boot the plugin will not display anything because it is not connect
 # Settings
 * **Display** : Options on how to display images
 * **Sync** : Active Folder and Files being synced with have a icon, while those not will have a dot icon
-* **Information** : Active document XML information
-* **Function>>** : Batch operations on Folder or Files with the intent to organize
+* **[Information](https://github.com/EyeOdin/imagine_board/wiki/Tab-Information)** : Active document XML information
+* **[Function>>](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function)** : Batch operations on Folder or Files with the intent to organize
 
 <br/>
 
