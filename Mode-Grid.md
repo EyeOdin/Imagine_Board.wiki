@@ -17,8 +17,10 @@ Grid mode aims to display a set of images in grid fashion. Grid mode is intercha
 # Context Menu
 Right click on the panel to access the following options
 
-* **Function>>** : Run active function on current image
-* **Pin Reference** : Pin current image to reference mode and is affected by clip
+> Requires non compressed files
+> * **Function>>** : Run active function on current image
+> * **Pin Reference** : Pin current image to reference mode and is affected by clip
+
 * **New Document** : Opens image as a new document
 
 > Requires a active document
