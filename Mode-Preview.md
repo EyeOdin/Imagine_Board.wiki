@@ -22,8 +22,10 @@ Preview mode is the Imagine Board main mode and it aims to display the image wit
 # Context Menu
 Right click on the panel to access the following options
 
-* **Function>>** : Run active function on current image
-* **Pin Reference** : Pin current image to reference mode and is affected by clip
+> Requires non compressed files
+> * **Function>>** : Run active function on current image
+> * **Pin Reference** : Pin current image to reference mode and is affected by clip
+
 * **Random** : Select a random image from the current list
 * **Location** : Open file location inside the operating system
 * **Copy** : Copy the "File Name", "Path Directory" or "Path Full" string to the clipboard
