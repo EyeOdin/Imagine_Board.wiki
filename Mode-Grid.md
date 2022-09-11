@@ -37,6 +37,6 @@ Drag and drop a selection of files or even a folder into the panel to apply the 
 # Mode Icons
 Grid mode options
 * **Folder** : LMB click to select the folder or RMB click to move up or down the folder tree
-* **Thread Cache** : Run thread to pre-cache images on the list to allow faster browsing
+* **Thumbnail Cache** : Run thread to pre-cache thumbnails on the list to allow faster browsing
 
 <br/>
