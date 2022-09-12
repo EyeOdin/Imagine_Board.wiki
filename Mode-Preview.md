@@ -62,8 +62,15 @@ Drag and drop a selection of files or even a folder into the panel to apply the 
 
 <br/>
 
+# Compressed Interface
+When a compressed file is selected a small compressed user interface pops up after a file check for images
+* **Compressed Number** : Current compressed image index on the list
+* **Compressed Slider** : Move handle to select a compressed image from the list
+
+<br/>
+
 # Animation Interface
-When a image with animation is in display a small animation user interface pops up
+When a image with animation is selected a small animation user interface pops up
 * **Frame Display** : Displays current and total amount of frames
 * **Frame Back** : When paused goes one frame back
 * **Play/Pause** : Plays and pauses the animation
