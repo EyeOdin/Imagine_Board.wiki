@@ -47,8 +47,8 @@ User adjusted options
 * **Thumbnail Smooth Scale** : Smooth scaling method when displaying thumbnails and it is also a slower to calculate
 * **Size U** : Horizontal grid divisions
 * **Size V** : Vertical grid divisions
-* **Cache Load** : When a index change is made how many images to the side will it try to load ahead of position of the grid
-* **Cache Clean** : When a index change is made how many images away to the side will it consider before cleaning them from memory
-* **Thread Images** : When "thumbnail Cache" button is activated, how many images will be requested to cache to each side of the current grid
+* **Cache Load** : When a index change is made how many images to each side of the grid will it load
+* **Cache Clean** : When a index change is made how many images to each side of the grid will it consider before cleaning them from memory
+* **Thread Images** : When "thumbnail Cache" button is activated, how many images will be requested to cache to each side of the grid
 
 <br/>
