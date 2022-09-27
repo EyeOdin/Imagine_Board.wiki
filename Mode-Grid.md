@@ -24,8 +24,8 @@ Right click on the panel to access the following options
 * **New Document** : Opens image as a new document
 
 > Requires a active document
-> * **Insert Layer** : Inserts image as a new layer on canvas and is affected by clip
-> * **Insert Reference** : Inserts image as a new reference on canvas and is affected by clip
+> * **Insert Layer** : Inserts image as a new layer on canvas
+> * **Insert Reference** : Inserts image as a new reference on canvas
 
 <br/>
 
