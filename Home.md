@@ -33,4 +33,4 @@ Various options that affect Imagine Board itself or to files around.
 <br/>
 
 ## Supported Formats
-kra, krz, ora, bmp, gif (preview), jpg, jpeg, png, pbm, pgm, ppm, xbm, xpm, tiff, psd, webp (preview), svg, svgz, zip
+kra, krz, ora, bmp, gif (preview), jpg, jpeg, png, pbm, pgm, ppm, xbm, xpm, tiff, psd, webp (preview), svg, svgz, zip (preview)
