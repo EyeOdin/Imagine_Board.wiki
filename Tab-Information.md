@@ -1,7 +1,7 @@
 # Settings
 Information tab aims to display the active document XML data and display it humanly readable.
 
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_info_full.png?raw=true)
+![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_006.png?raw=true)
 
 # XML Entries
 
@@ -26,7 +26,7 @@ Information tab aims to display the active document XML data and display it huma
 > * **Creation** : Creation date >> How long has it been since creation in YY.MM.DD.hh.mm.ss
 > * **Language** : Author language
 
-> Read
+> Read + Edit
 > * **Nick-Name** : Alias
 > * **Full-Name** : Name and Surname
 > * **Initials** : Name initials
