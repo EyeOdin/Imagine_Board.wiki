@@ -2,7 +2,6 @@
 Preview mode is the Imagine Board main mode and it aims to display the image with the best resolution possible and readability. Preview mode is interchangeable with [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) mode as both display the same list at the same time. Preview is able to display animated image files.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_001.png?raw=true)
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_anim_01.webp?raw=true)
 
 # Display Interaction
 * **LMB x1** : Display filename
@@ -67,6 +66,8 @@ When a compressed file is selected a small compressed user interface pops up aft
 * **Compressed Number** : Current compressed image index on the list
 * **Compressed Slider** : Move handle to select a compressed image from the list
 
+![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_comp_01.png?raw=true)
+
 <br/>
 
 # Animation Interface
@@ -75,6 +76,8 @@ When a image with animation is selected a small animation user interface pops up
 * **Frame Back** : When paused goes one frame back
 * **Play/Pause** : Plays and pauses the animation
 * **Frame Forward** : When paused goes one frame forward
+
+![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_anim_01.png?raw=true)
 
 <br/>
 
