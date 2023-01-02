@@ -7,13 +7,13 @@ Preview mode is the Imagine Board main mode and it aims to display the image wit
 # Display Interaction
 * **LMB x1** : Display filename
 * **LMB x2** : Change to Grid mode
-* **SHIFT + LMB(drag)** : Camera Pan
-* **SHIFT + RMB(drag)** : Camera Zoom
+* **SHIFT + LMB (drag)** : Camera Pan
+* **SHIFT + RMB (drag)** : Camera Zoom
 * **CTRL + LMB** : Pagination Single, tap on the top or bottom edge
-* **CTRL + LMB(drag)** : Pagination Stylus, press on center and drag horizontal or vertical (before drag does Camera Reset)
-* **CTRL + SHIFT + LMB(drag)** : Pagination Compressed, with a compressed file open drag horizontal or vertical
-* **ALT + LMB(drag)** : Drag and drop file.
-* **MMB(drag)** : Camera Pan, press and drag
+* **CTRL + LMB (drag)** : Pagination Stylus, press on center and drag horizontal or vertical (before drag does Camera Reset)
+* **CTRL + SHIFT + LMB (drag)** : Pagination Compressed, with a compressed file open drag horizontal or vertical
+* **ALT + LMB (drag)** : Drag and drop file.
+* **MMB (drag)** : Camera Pan, press and drag
 * **WHEEL** : Pagination Single
 * **SHIFT + WHEEL** : Camera Zoom
 * **(CTRL or CTRL+SHIFT) + WHEEL** : Pagination Single inside a compressed file
@@ -36,7 +36,7 @@ Right click on the panel to access the following options
 > * **Pick Color** : Toggle on for LMB press to pick colors from the image
 
 > Requires a static image
-> * **View Greyscale** : Toggle on for a greyscale display
+> * **View Grayscale** : Toggle on for a grayscale display
 > * **Flip Horizontal** : Toggle on to mirror the image horizontally
 > * **Flip Vertical** : Toggle on to mirror the image vertically
 > * **Clip Image** : Creates a section to clip when using "Insert Layer", "Insert Reference" or "Pin Reference"
