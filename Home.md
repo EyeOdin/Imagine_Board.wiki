@@ -16,26 +16,18 @@ On the boot the plugin will not display anything because it is not connected to 
 * **Mode Icons** : Options available to a given mode
 * **Search** : Filter results by using keywords and those after "not" will exclude from the results (preview and grid)
 * **Index Number** : Current image index on the list (preview and grid)
+* **Screen** : When in Full screen mode it reverts back to normal.
 * **Settings** : Open Settings
 
 <br/>
 
 # Settings Tabs
-Various options.
+Various options that affect Imagine Board itself or to files around.
 
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_004.png?raw=true)
 * **Display** : Options on how to display images
-
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_005.png?raw=true)
 * **Sync** : Active Folder and Files being synced with have a icon (folder: directory open, dot: files inside the directory, page: files independent of the directory, T: text object)
-
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_006.png?raw=true)
 * **[Information](https://github.com/EyeOdin/imagine_board/wiki/Tab-Information)** : Active document XML information
-
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_007.png?raw=true)
 * **Export** : Quickly export images from the Clipboard or Canvas into the opened directory.
-
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_008.png?raw=true)
 * **[Function>>](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function)** : Batch operations on Folder or Files with the intent to organize
 
 <br/>
