@@ -17,7 +17,7 @@ Information tab aims to display the active document XML data and display it huma
 > * **Abstract** : Descriptive text
 > * **Language** : Supported language
 
-> Read
+> Read and Edit
 > * **Creator** : Active author profile
 > * **Edit-Cycles** : Edit Cycles >> in YY.MM.DD.hh.mm.ss
 > * **Edit-Time** : Edit Time >> in YY.MM.DD.hh.mm.ss
@@ -26,7 +26,7 @@ Information tab aims to display the active document XML data and display it huma
 > * **Creation** : Creation date >> How long has it been since creation in YY.MM.DD.hh.mm.ss
 > * **Language** : Author language
 
-> Read + Edit
+> Read
 > * **Nick-Name** : Alias
 > * **Full-Name** : Name and Surname
 > * **Initials** : Name initials
