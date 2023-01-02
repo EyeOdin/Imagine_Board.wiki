@@ -21,10 +21,21 @@ On the boot the plugin will not display anything because it is not connected to 
 <br/>
 
 # Settings Tabs
+Various options.
+
+![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_004.png?raw=true)
 * **Display** : Options on how to display images
+
+![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_005.png?raw=true)
 * **Sync** : Active Folder and Files being synced with have a icon (folder: directory open, dot: files inside the directory, page: files independent of the directory, T: text object)
+
+![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_006.png?raw=true)
 * **[Information](https://github.com/EyeOdin/imagine_board/wiki/Tab-Information)** : Active document XML information
-* **Export** : 
+
+![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_007.png?raw=true)
+* **Export** : Quickly export images from the Clipboard or Canvas into the opened directory.
+
+![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_008.png?raw=true)
 * **[Function>>](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function)** : Batch operations on Folder or Files with the intent to organize
 
 <br/>
