@@ -15,7 +15,7 @@ Function>> tab aims to quickly organize image folders for the purpose of filteri
 * **Operation** : Input preset operation to run
 * **String** : Input keywords on the box and then highlight select the strings to be used on the operation
 * **Number** : Input starting counter number to be used on the operation
-* **Path Run** : Set a valid file/folder path to run function
+* **Path** : Set a valid file/folder path to run function
 * **Progress Bar** : Function progress bar
 
 ## Operations
