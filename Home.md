@@ -1,7 +1,7 @@
 Imagine Board displays and organizes images to inspire the artists imagination. It has three main modes [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview), [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) and [Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode-Reference).
 
 # Default State
-On the first boot the plugin will not display anything because it is not connected to anything so it will look empty.
+On the boot the plugin will not display anything because it is not connected to anything so it will look empty.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_boot_preview.png?raw=true)
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_boot_grid.png?raw=true)
