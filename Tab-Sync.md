@@ -13,7 +13,7 @@ Sync tab changes internal settings for synchronization to files on the system an
 <br/>
 
 # Current Sync List
-Displays items currently in sync.
+Displays items currently in sync with various icons to display status.
 
 * Folder - folder with all its contents in sync (path)
 * Dot - files inside the folder and ignored (path)
