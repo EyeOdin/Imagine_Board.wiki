@@ -24,10 +24,10 @@ On the boot the plugin will not display anything because it is not connected to 
 # Settings Tabs
 Various options that affect Imagine Board itself or to files around.
 
-* **Display** : Options on how to display images
-* **Sync** : Active Folder and Files being synced with have a icon (folder: directory open, dot: files inside the directory, page: files independent of the directory, T: text object)
+* **[Display](https://github.com/EyeOdin/imagine_board/wiki/Tab-Display)** : Options on how to display images
+* **[Sync](https://github.com/EyeOdin/imagine_board/wiki/Tab-Sync)** : Active Folder and Files being synced with have a icon (folder: directory open, dot: files inside the directory, page: files independent of the directory, T: text object)
 * **[Information](https://github.com/EyeOdin/imagine_board/wiki/Tab-Information)** : Active document XML information
-* **Export** : Quickly export images from the Clipboard or Canvas into the opened directory.
+* **[Export](https://github.com/EyeOdin/imagine_board/wiki/Tab-Export)** : Quickly export images from the Clipboard or Canvas into the opened directory.
 * **[Function>>](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function)** : Batch operations on Folder or Files with the intent to organize
 
 <br/>
