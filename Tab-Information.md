@@ -1,5 +1,5 @@
 # Settings
-Information tab aims to display the active document XML data and display it humanly readable.
+Information tab targets the active document XML data and display it humanly readable.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_006.png?raw=true)
 
