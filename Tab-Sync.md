@@ -1,30 +1,21 @@
 # Settings
-Sync tab changes internal settings for it's display and functionality.
+Sync tab changes internal settings for synchronization to files on the system and keeps track of them.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_005.png?raw=true)
 
 <br/>
 
-# UI
-* **Window** : Transparency of the docker when floating
-* **Insert Size** : Toggle Insert size from Natural to Fit to Document
+# Items
+* **Lists** : Select the display list for [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview) and [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) mode (Folder, Recent Documents and Reference Images)
+* **Directory** : Display Normal or Backup~ files inside the list
+* **Sort DIR** : Folder sorting method to consider when ordering the list
 
 <br/>
 
-# Preview
-Check the settings in the [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview) page.
+# Current Sync List
+Displays items currently in sync.
 
-# Grid
-Check the settings in the [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) page.
-
-# Reference
-Check the settings in the [Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode-Reference) page.
-
-<br/>
-
-## Annotations
-Saving and loading data from [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview), [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) and [Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode-Reference) mode.
-* **Auto Save to KRA** : When saving the KRA document data will be save into it
-* **Load from KRA** : load data from the KRA document
-* **Auto Save to File** : Editing will save data into a file `*.imagine_board.eo` with the same name and location as the active document
-* **Load from File** : load data from a `*.imagine_board.eo` file
+* Folder - folder with all its contents in sync (path)
+* Dot - files inside the folder and ignored (path)
+* File - individual files in sync (path)
+* Text - text object in reference (string)
