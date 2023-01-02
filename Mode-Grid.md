@@ -21,6 +21,7 @@ Right click on the panel to access the following options
 > * **Function>>** : Run active function on current image
 > * **Pin Reference** : Pin current image to reference mode and is affected by clip
 
+* **File Location** : Open file location inside the operating system
 * **New Document** : Opens image as a new document
 
 > Requires a active document
