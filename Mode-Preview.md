@@ -7,17 +7,17 @@ Preview mode is the Imagine Board main mode and it aims to display the image wit
 # Display Interaction
 * **LMB x1** : Display filename
 * **LMB x2** : Change to Grid mode
-* **SHIFT + LMB** : Camera Pan
-* **SHIFT + RMB** : Camera Zoom
+* **SHIFT + LMB(drag)** : Camera Pan
+* **SHIFT + RMB(drag)** : Camera Zoom
 * **CTRL + LMB** : Pagination Single, tap on the top or bottom edge
-* **CTRL + LMB** : Pagination Stylus, press on center and drag horizontal or vertical (before drag does Camera Reset)
-* **CTRL + SHIFT + LMB** : Pagination Compressed, with a compressed file open drag horizontal or vertical
-* **ALT + LMB** : Drag and drop file.
-* **MMB** : Camera Pan, press and drag
+* **CTRL + LMB(drag)** : Pagination Stylus, press on center and drag horizontal or vertical (before drag does Camera Reset)
+* **CTRL + SHIFT + LMB(drag)** : Pagination Compressed, with a compressed file open drag horizontal or vertical
+* **ALT + LMB(drag)** : Drag and drop file.
+* **MMB(drag)** : Camera Pan, press and drag
 * **WHEEL** : Pagination Single
 * **SHIFT + WHEEL** : Camera Zoom
-* **(CTRL or CTRL+SHIFT) + WHEEL** : Pagination Compressed, with a compressed file open
-* **SHORTCUTS** : Pagination Single
+* **(CTRL or CTRL+SHIFT) + WHEEL** : Pagination Single inside a compressed file
+* **SHORTCUTS** : Pagination Single (on compressed files will paginate but not exit the file)
 
 <br/>
 
@@ -28,11 +28,11 @@ Right click on the panel to access the following options
 > * **Function>>** : Run active function on current image
 > * **Pin Reference** : Pin current image to reference mode and is affected by clip
 
-* **Random** : Select a random image from the current list
-* **Location** : Open file location inside the operating system
+* **File Location** : Open file location inside the operating system
+* **Random Index** : Select a random image from the current list
 * **Copy** : Copy the "File Name", "Path Directory" or "Path Full" string to the clipboard
 
-> Requires Pigment.O
+> Requires Pigment.O for Color management
 > * **Pick Color** : Toggle on for LMB press to pick colors from the image
 
 > Requires a static image
@@ -46,11 +46,11 @@ Right click on the panel to access the following options
 > * **Export Current Frame** : The frame currently in display will be exported and saved next to the source file
 > * **Export All Frames** : All frames will be exported and saved next to the source file
 
-* **New Document** : Opens image as a new document
-
-> Requires a active document
-> * **Insert Layer** : Inserts image as a new layer on canvas and is affected by clip
-> * **Insert Reference** : Inserts image as a new reference on canvas and is affected by clip
+> Requires non compressed files
+> * **New Document** : Opens image as a new document
+> > Requires a active document
+> > * **Insert Layer** : Inserts image as a new layer on canvas and is affected by clip
+> > * **Insert Reference** : Inserts image as a new reference on canvas and is affected by clip
 
 ## Color Picker Notes
 When color picking Imagine Board will send the color to Pigment.O for color management and application. However if Pigment.O is not present on the system it will be marked with "Pick Color [OFF]" and it will only work within the RGB color space which is enough for basic usage.
