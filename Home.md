@@ -11,7 +11,7 @@ On the boot the plugin will not display anything because it is not connected to 
 
 # User Interface
 * **Progress Bar** : Cache thread progress (grid)
-* **Index Slider** : Move handle to select a image from the active list (preview and grid)
+* **Index Slider** : Move handle to select a image from the active list (Preview and Grid)
 * **Mode Index** : Select mode between [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview), [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) and [Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode-Reference).
 * **Mode Icons** : Options available to a given mode
 * **Search** : Filter results by using keywords and those after "not" will exclude from the results (preview and grid)
@@ -25,7 +25,7 @@ On the boot the plugin will not display anything because it is not connected to 
 Various options that affect Imagine Board itself or to files around.
 
 * **[Display](https://github.com/EyeOdin/imagine_board/wiki/Tab-Display)** : Options on how to display images
-* **[Sync](https://github.com/EyeOdin/imagine_board/wiki/Tab-Sync)** : Active Folder and Files being synced with have a icon (folder: directory open, dot: files inside the directory, page: files independent of the directory, T: text object)
+* **[Sync](https://github.com/EyeOdin/imagine_board/wiki/Tab-Sync)** : Active Folder and Files being synced with have descriptive state icon
 * **[Information](https://github.com/EyeOdin/imagine_board/wiki/Tab-Information)** : Active document XML information
 * **[Export](https://github.com/EyeOdin/imagine_board/wiki/Tab-Export)** : Quickly export images from the Clipboard or Canvas into the opened directory.
 * **[Function>>](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function)** : Batch operations on Folder or Files with the intent to organize
