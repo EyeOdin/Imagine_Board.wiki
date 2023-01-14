@@ -11,7 +11,7 @@ Reference mode aims to hold a set of pins from various sources composed into a c
 * **SHIFT + RMB (drag)** : Camera Zoom
 * **CTRL + LMB** : Select or deselect Pin
 * **ALT + LMB (drag)** : Drag and drop
-* **SHIFT+CTRL + LMB (drag)** : Pin complex transform (rotate or clip)
+* **SHIFT + CTRL + LMB (drag)** : Pin complex transform (rotate or clip)
 * **MMB (drag)** : Camera Pan
 * **WHEEL** : Camera Zoom
 * **SHORTCUTS** : Undo and redo
