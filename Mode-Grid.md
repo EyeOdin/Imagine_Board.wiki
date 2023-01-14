@@ -7,7 +7,7 @@ Grid mode aims to display a set of images in grid fashion. Grid mode is intercha
 * **LMB x1** : Display filename
 * **LMB x2** : Change to Preview Mode
 * **CTRL + LMB** : Pagination Single, tap on the top or bottom edge
-* **CTRL + LMB** : Pagination Stylus, tap on center and drag horizontal or vertical
+* **CTRL + LMB** : Pagination Stylus, tap on center and drag vertically
 * **ALT + LMB** : Drag and drop file
 * **WHEEL** : Pagination Single
 * **SHORTCUTS** : Pagination Single
