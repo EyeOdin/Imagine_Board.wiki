@@ -35,6 +35,8 @@ Right click on the panel to access options relative to the element clicked
 > ## Board
 > * **Insert Text** : Create a Pin with text
 > * **Select All** : Select all pins on the board
+> > Requires Pigment.O for Color management
+> > * **Pick Color** : Toggle on for LMB press to pick colors from the image
 > * **Rebase** : Refresh all elements
 > * **Delete** : Delete all pins from the board
 
