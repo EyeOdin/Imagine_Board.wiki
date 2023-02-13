@@ -51,9 +51,6 @@ Right click on the panel to access the following options
 > > * **Insert Layer** : Inserts image as a new layer on canvas and is affected by clip
 > > * **Insert Reference** : Inserts image as a new reference on canvas and is affected by clip
 
-## Color Picker Notes
-When color picking Imagine Board will send the color to Pigment.O for color management and application. However if Pigment.O is not present on the system it will be marked with "Pick Color [OFF]" and it will only work within the RGB color space which is enough for basic usage.
-
 <br/>
 
 # Batch Function>>
