@@ -24,6 +24,9 @@ Right click on the panel to access the following options
 * **File Location** : Open file location inside the operating system
 * **New Document** : Opens image as a new document
 
+> Requires Pigment.O for Color management
+> * **Pick Color** : Toggle on for LMB press to pick colors from the image
+
 > Requires a active document
 > * **Insert Layer** : Inserts image as a new layer on canvas
 > * **Insert Reference** : Inserts image as a new reference on canvas
