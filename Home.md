@@ -32,5 +32,10 @@ Various options that affect Imagine Board itself or to files around.
 
 <br/>
 
+## Color Picker Notes
+When color picking Imagine Board will send the color to Pigment.O for color management and application. However if Pigment.O is not present on the system it will be marked with "Pick Color [OFF]" and it will only work within the RGB color space which is enough for basic usage.
+
+<br/>
+
 # Supported File Formats
 kra, krz, ora, bmp, gif (preview), jpg, jpeg, png, pbm, pgm, ppm, xbm, xpm, tiff, psd, webp (preview), svg, svgz, zip (preview)
