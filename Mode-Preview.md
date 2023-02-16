@@ -60,21 +60,24 @@ Drag and drop a selection of files or even a folder into the panel to apply the 
 
 # Compressed Interface
 When a compressed file is selected a small compressed user interface pops up after a file check for images
+
+![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_comp_01.png?raw=true)
+
 * **Compressed Number** : Current compressed image index on the list
 * **Compressed Slider** : Move handle to select a compressed image from the list
 
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_comp_01.png?raw=true)
 
 <br/>
 
 # Animation Interface
 When a image with animation is selected a small animation user interface pops up
+
+![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_anim_01.png?raw=true)
+
 * **Frame Display** : Displays current and total amount of frames
 * **Frame Back** : When paused goes one frame back
 * **Play/Pause** : Plays and pauses the animation
 * **Frame Forward** : When paused goes one frame forward
-
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_anim_01.png?raw=true)
 
 <br/>
 
