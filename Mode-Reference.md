@@ -41,7 +41,7 @@ Right click on the panel to access options relative to the element clicked
 > * **Delete** : Delete all pins from the board
 
 > ## Pin
-> > Requires Image
+> > Requires Image (pin)
 > > * **Zoom Pin** : Amplify display (is affected by Edits)
 > > * **Greyscale** : Toggle greyscale display
 > > * **Flip Horizontal** : Toggle flip horizontal display
