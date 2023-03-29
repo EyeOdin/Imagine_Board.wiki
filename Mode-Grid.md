@@ -4,13 +4,13 @@ Grid mode aims to display a set of images in grid fashion. Grid mode is intercha
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_002.png?raw=true)
 
 # Display Interaction
-* **LMB x1** : Display filename
+* **LMB x1** : Display file `name.extension`
 * **LMB x2** : Change to Preview Mode
-* **CTRL + LMB** : Pagination Single, tap on the top or bottom edge
-* **CTRL + LMB** : Pagination Stylus, tap on center and drag vertically
+* **CTRL + LMB** : Pagination single line change ( tap on the top or bottom edge )
+* **CTRL + LMB** : Pagination continuous line change ( tap on center and drag vertically )
 * **ALT + LMB** : Drag and drop file
-* **WHEEL** : Pagination Single
-* **SHORTCUTS** : Pagination Single
+* **WHEEL** : Pagination single line change
+* **SHORTCUTS** : Pagination single line change
 
 <br/>
 
@@ -19,14 +19,15 @@ Right click on the panel to access the following options
 
 > Requires non compressed files
 > * **Function>>** : Run active function on current image
-> * **Pin Reference** : Pin current image to reference mode and is affected by clip
+> * **Pin Reference** : Pin current image to reference mode
 
 * **File Location** : Open file location inside the operating system
+
+> Requires Pigment.O
+> * **Pick Color** : Toggle on for LMB press to pick colors from the widget
+> * **Analyze Color** : Send image path to Pigment.O for analysis
+
 * **New Document** : Opens image as a new document
-
-> Requires Pigment.O for Color management
-> * **Pick Color** : Toggle on for LMB press to pick colors from the image
-
 > Requires a active document
 > * **Insert Layer** : Inserts image as a new layer on canvas
 > * **Insert Reference** : Inserts image as a new reference on canvas
@@ -34,7 +35,7 @@ Right click on the panel to access the following options
 <br/>
 
 # Batch Function>>
-Drag and drop a selection of files or even a folder into the panel to apply the active function to that selection regardless of source. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function) for more information.
+Drag and drop a selection of folders and or files into the panel to apply the active Function>> to that selection regardless of source. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function) for more information.
 
 <br/>
 
@@ -48,11 +49,11 @@ Grid mode options
 # Settings
 User adjusted options
 * **Thumbnail Fit Ratio** : Fit the whole image inside the available thumbnail space
-* **Thumbnail Smooth Scale** : Smooth scaling method when displaying thumbnails and it is also a slower to calculate
-* **Size U** : Horizontal grid divisions
-* **Size V** : Vertical grid divisions
-* **Cache Load** : When a index change is made how many images to each side of the grid will it load
-* **Cache Clean** : When a index change is made how many images to each side of the grid will it consider before cleaning them from memory
-* **Thread Images** : When "thumbnail Cache" button is activated, how many images will be requested to cache to each side of the grid
+* **Thumbnail Smooth Scale** : Smooth scaling method when displaying thumbnails ( slower )
+* **Size U** : Number of horizontal grid divisions
+* **Size V** : Number of vertical grid divisions
+* **Cache Load** : When a index change is made LOAD images into cache that are up to X amount of images afar to each side of the display grid ( small numbers )
+* **Cache Clean** : When a index change is made CLEAN images from cache that are further than X amount of images afar to each side of the display grid ( big numbers as ram allows )
+* **Thread Images** : When activated LOAD images with a pre-cache request that are up to X amount of images afar to each side of the display grid ( big numbers as ram allows)
 
 <br/>
