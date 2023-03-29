@@ -6,11 +6,11 @@ Grid mode aims to display a set of images in grid fashion. Grid mode is intercha
 # Display Interaction
 * **LMB x1** : Display file `name.extension`
 * **LMB x2** : Change to Preview Mode
-* **CTRL + LMB** : Pagination single line change ( tap on the top or bottom edge )
-* **CTRL + LMB** : Pagination continuous line change ( tap on center and drag vertically )
+* **CTRL + LMB** : Pagination grid line ( tap on the top or bottom edge )
+* **CTRL + LMB** : Pagination stylus grid line ( tap on center and drag vertically )
 * **ALT + LMB** : Drag and drop file
-* **WHEEL** : Pagination single line change
-* **SHORTCUTS** : Pagination single line change
+* **WHEEL** : Pagination grid line
+* **SHORTCUTS** : Pagination grid line
 
 <br/>
 
