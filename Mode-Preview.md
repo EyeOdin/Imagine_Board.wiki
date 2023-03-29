@@ -4,80 +4,81 @@ Preview mode is the Imagine Board main mode and it aims to display the image wit
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_001.png?raw=true)
 
 # Display Interaction
-* **LMB x1** : Display filename
+* **LMB x1** : Display file `name.extension`
 * **LMB x2** : Change to Grid mode
-* **SHIFT + LMB (drag)** : Camera Pan
-* **SHIFT + RMB (drag)** : Camera Zoom
-* **CTRL + LMB** : Pagination Single, tap on the top or bottom edge
-* **CTRL + LMB (drag)** : Pagination Stylus, press on center and drag horizontal or vertical (before drag does Camera Reset)
-* **CTRL + SHIFT + LMB (drag)** : Pagination Compressed, with a compressed file open drag horizontal or vertical
-* **ALT + LMB (drag)** : Drag and drop file.
-* **MMB (drag)** : Camera Pan, press and drag
-* **WHEEL** : Pagination Single
+* **SHIFT + LMB ( drag )** : Camera Pan
+* **SHIFT + RMB ( drag )** : Camera Zoom
+* **CTRL + LMB** : Pagination image index ( tap on the top or bottom edge )
+* **CTRL + LMB ( drag )** : Pagination stylus image index ( press on center and drag horizontal or vertical ) ( tap for Camera Reset )
+* **CTRL + SHIFT + LMB ( drag )** : Pagination compressed image index ( press and drag horizontal or vertical ) ( compressed file )
+* **ALT + LMB ( drag )** : Drag and drop file
+* **MMB ( drag )** : Camera Pan
+* **WHEEL** : Pagination image index
 * **SHIFT + WHEEL** : Camera Zoom
-* **(CTRL or CTRL+SHIFT) + WHEEL** : Pagination Single inside a compressed file
-* **SHORTCUTS** : Pagination Single (on compressed files will paginate but not exit the file)
+* **( CTRL or CTRL+SHIFT ) + WHEEL** : Pagination image index ( compressed file )
+* **SHORTCUTS** : Pagination image index ( with compressed file will paginate compressed only )
 
 <br/>
 
 # Context Menu
 Right click on the panel to access the following options
 
-> Requires non compressed files
+> Requires non compressed file
 > * **Function>>** : Run active function on current image
-> * **Pin Reference** : Pin current image to reference mode and is affected by clip
+> * **Pin Reference** : Pin current image to reference mode ( affected by clip )
 
 * **File Location** : Open file location inside the operating system
-* **Random Index** : Select a random image from the current list
+* **Random Index** : Select a random image index from the current list
 * **Copy** : Copy the "File Name", "Path Directory" or "Path Full" string to the clipboard
 
-> Requires Pigment.O for Color management
-> * **Pick Color** : Toggle on for LMB press to pick colors from the image
+> Requires Pigment.O
+> * **Pick Color** : Toggle on for LMB press to pick colors from the widget
+> * **Analyze Color** : Send image path to Pigment.O for analysis
 
 > Requires a static image
 > * **View Grayscale** : Toggle on for a grayscale display
 > * **Flip Horizontal** : Toggle on to mirror the image horizontally
 > * **Flip Vertical** : Toggle on to mirror the image vertically
 > * **Clip Image** : Creates a section to clip when using "Insert Layer", "Insert Reference" or "Pin Reference"
-> * **Rotate Image** : Rotates a images and saves right after to disk
+> * **Rotate Image** : Rotates a image ( optional save after )
 
 > Requires a animated image
 > * **Export Current Frame** : The frame currently in display will be exported and saved next to the source file
 > * **Export All Frames** : All frames will be exported and saved next to the source file
 
-> Requires non compressed files
+> Requires non compressed file
 > * **New Document** : Opens image as a new document
 > > Requires a active document
-> > * **Insert Layer** : Inserts image as a new layer on canvas and is affected by clip
-> > * **Insert Reference** : Inserts image as a new reference on canvas and is affected by clip
+> > * **Insert Layer** : Inserts image as a new layer on canvas ( affected by clip )
+> > * **Insert Reference** : Inserts image as a new reference on canvas ( affected by clip )
 
 <br/>
 
 # Batch Function>>
-Drag and drop a selection of files or even a folder into the panel to apply the active function to that selection regardless of source. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function) for more information.
+Drag and drop a selection of folders and or files into the panel to apply the active Function>> to that selection regardless of source. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function) for more information.
 
 <br/>
 
 # Compressed Interface
-When a compressed file is selected a small compressed user interface pops up after a file check for images
+When a compressed file is selected, a compressed UI is displayed during the file check
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_comp_01.png?raw=true)
 
-* **Compressed Number** : Current compressed image index on the list
-* **Compressed Slider** : Move handle to select a compressed image from the list
+* **Compressed Number** : Index number for compressed image index
+* **Compressed Slider** : Slider position for compressed image index
 
 
 <br/>
 
 # Animation Interface
-When a image with animation is selected a small animation user interface pops up
+When a animation file is selected, a animation UI is displayed
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_anim_01.png?raw=true)
 
 * **Frame Display** : Displays current and total amount of frames
-* **Frame Back** : When paused goes one frame back
-* **Play/Pause** : Plays and pauses the animation
-* **Frame Forward** : When paused goes one frame forward
+* **Frame Back** : When paused goes one frame back ( can pause )
+* **Play/Pause** : Toggles between play and pause state
+* **Frame Forward** : When paused goes one frame forward ( can pause )
 
 <br/>
 
