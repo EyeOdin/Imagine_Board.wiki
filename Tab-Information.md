@@ -1,38 +1,38 @@
 # Settings
-Information tab targets the active document XML data and display it humanly readable.
+Information tab opens the active document XML data and displays it humanly readable.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_006.png?raw=true)
 
 # XML Entries
 
-> Read
-> * **Path** : Document file path
+> Document
+> * **Path** : Document file name
+> * **Krita** : Document saved in the given krita version ( null means unknown )
 
-> Editable
+> Header
 > * **Title** : File basename
-> * **Subject** : Theme
-> * **Keyword** : Relevant keywords
-> * **License** : Valid license
 > * **Description** : Descriptive text
-> * **Abstract** : Descriptive text
-> * **Language** : Supported language
+> * **Keyword** : Relevant keywords
+> * **Subject** : Relevant subject
+> * **License** : Valid license of the file
+> * **Language** : Relevant language
+> * **Abstract** : Empty field
 
-> Read and Edit
-> * **Creator** : Active author profile
-> * **Edit-Cycles** : Edit Cycles >> in YY.MM.DD.hh.mm.ss
-> * **Edit-Time** : Edit Time >> in YY.MM.DD.hh.mm.ss
-> * **Cost** : Considering Edit-Time makes dynamic calculation of rate or total cost (calculation)
+> Time
 > * **Date** : Current date
-> * **Creation** : Creation date >> How long has it been since creation in YY.MM.DD.hh.mm.ss
-> * **Language** : Author language
+> * **Creation** : Creation date >> How long has it been since creation ( YY.MM.DD.hh.mm.ss )
+> * **Edit-Cycles** : Edit Cycles >> Editing cycles ( YY.MM.DD.hh.mm.ss )
+> * **Edit-Time** : Edit Time >> Editing time ( YY.MM.DD.hh.mm.ss )
+> * **Cost** : Considering Edit-Time makes dynamic calculation for Rate and Total cost
 
-> Read
+> Author
+> * **Creator** : Active author
 > * **Nick-Name** : Alias
 > * **Full-Name** : Name and Surname
-> * **Initials** : Name initials
-> * **Author-Title** : Author title
-> * **Position** : Author Position
+> * **Initials** : Full-Name initials
+> * **Author-Title** : Title
+> * **Position** : Position
 > * **Company** : Company
-> * **Contact** : Contact information (homepage, e-mail, post address, telephone and fax)
+> * **Contact** : Contact information ( homepage, e-mail, post address, telephone and fax )
 
 <br/>
