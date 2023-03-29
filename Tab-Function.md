@@ -1,5 +1,5 @@
 # Settings
-Function>> tab targets any file on the system to quickly organize them for the purpose of filtering using a standard naming convention.
+Function>> tab sets a preset operation to be used multiple times and in batch to multiple files while retaining a easy to setup process. It does file management operations to organize image files in order to create better filtering by using a standard naming convention.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_007.png?raw=true)
 
@@ -10,13 +10,16 @@ Function>> tab targets any file on the system to quickly organize them for the p
 
 <br/>
 
-# UI Elements
-* **Filename** : Name of the file
-* **Operation** : Input preset operation to run
-* **String** : Input keywords on the box and then highlight select the strings to be used on the operation
-* **Number** : Input starting counter number to be used on the operation
-* **Path** : Set a valid file/folder path to run function
-* **Progress Bar** : Function progress bar
+# Source
+* **Path** : Set a valid path to a folder or file to be the source image objects for the operation
+
+# Operation
+* **Operation** : Input preset operation
+* **String** : Input keywords and select the ones for key/rename operations
+* **Number** : Input starting number for order operations
+* **Destination** : Set a valid path to a folder to receive files for save operations
+* **Info** : Display current/last operation results
+* **Progress Bar** : Display current operation progress
 
 ## Operations
 * **>>** : None
@@ -24,19 +27,19 @@ Function>> tab targets any file on the system to quickly organize them for the p
 * **Key Replace** : Replace all keywords from the filename in brackets
 * **Key Remove** : Remove keywords from the filename in brackets
 * **Key Clean** : Clean all keywords from the filename in brackets
-* **Key Populate** : Populate string list with keywords in brackets
+* **Key Populate** : Populate string list with keywords from selection
 * **Rename Order** : Rename files basename in numerical order
 * **Rename Age** : Renames files basename in chronological order
 * **Rename Random** : Rename files basename in random order
-* **Save Original** : Saves files original basename to the panel display directory
-* **Save Order** : Saves files basename in numerical order to the panel display directory
-* **Search Null** : Searches Null files that are visually broken and **NULL** keyword is set in brackets
-* **Search Copy** : Searches Copy files that are visually identical and **COPY** keyword is set in brackets
+* **Save Original** : Saves files original basename to the destination
+* **Save Order** : Saves files basename in numerical order to the destination
+* **Search Null** : Searches Null files that are visually broken and replaces keywords with **NULL**
+* **Search Copy** : Searches Copy files that are visually identical and replaces keywords with **COPY**
 
 <br/>
 
 # How to Run a Function>>
-Select the settings of the function you want to run (operation, strings and number) then do one of the following
+Select the settings of the function operation you want to run then do one of the following:
 * Context menu of a image and select "Function>>"
-* Drag and Drop a set of files/folder into the "Preview" or "Grid" panel.
-* Set a valid path to "Path Location" and press "Path Run"
+* Drag and Drop a set of folders and or Files into the "Preview" or "Grid" panel
+* Set a valid path to "Source Path" and press ">>"
