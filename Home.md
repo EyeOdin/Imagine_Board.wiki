@@ -10,13 +10,13 @@ On boot the plugin will not display anything because it is not connected to anyt
 <br/>
 
 # User Interface
-* **Progress Bar** : Cache thread progress
-* **Index Slider** : Move handle to select a image from the active list (Preview and Grid)
+* **Progress Bar** : Display operation progress
+* **Index Slider** : Slider position for list image index ( Preview and Grid )
 * **Mode Index** : Select mode between [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview), [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) and [Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode-Reference).
-* **Mode Icons** : Options available to a given mode
-* **Search** : Filter results by using keywords and those after "not" will exclude from the results (preview and grid)
-* **Index Number** : Current image index on the list (Preview and Grid)
-* **Screen** : When in Full screen mode it reverts back to normal. Full screen is only available through action (shortcuts).
+* **Mode Icons** : Quick options available to a given mode
+* **Search** : Filter results with positive keywords and those after "not" will be negative keywords ( Preview and Grid )
+* **Index Number** : Index number for list image index ( Preview and Grid )
+* **Screen** : When in Full screen mode it reverts back to normal ( Full screen is action only )
 * **Settings** : Open Settings
 
 <br/>
@@ -24,15 +24,15 @@ On boot the plugin will not display anything because it is not connected to anyt
 # Settings Tabs
 Various options that affect Imagine Board itself or to files around.
 
-* **[Display](https://github.com/EyeOdin/imagine_board/wiki/Tab-Display)** : Options on how to display images
-* **[Sync](https://github.com/EyeOdin/imagine_board/wiki/Tab-Sync)** : Active Folder and Files being synced with have descriptive state icon
+* **[Display](https://github.com/EyeOdin/imagine_board/wiki/Tab-Display)** : Options for display
+* **[Sync](https://github.com/EyeOdin/imagine_board/wiki/Tab-Sync)** : Active folder and files in sync
 * **[Information](https://github.com/EyeOdin/imagine_board/wiki/Tab-Information)** : Active document XML information
 * **[Function>>](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function)** : Batch file management operations on Folders and Files
 
 <br/>
 
 ## Color Picker Notes
-When color picking Imagine Board will send the color directly to Pigment.O for color management and application. However if Pigment.O is not present on the system it will be marked with "Pick Color [OFF]" and it will only work within the RGB color space which is enough for basic usage.
+When color picking Imagine Board will send the color directly to Pigment.O for color management. However if Pigment.O is not present on the system it will be marked with "Pick Color [RGB]" and it will only work with RGB color space.
 
 <br/>
 
