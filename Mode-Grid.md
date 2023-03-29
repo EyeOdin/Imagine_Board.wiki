@@ -17,7 +17,7 @@ Grid mode aims to display a set of images in grid fashion. Grid mode is intercha
 # Context Menu
 Right click on the panel to access the following options
 
-> Requires non compressed files
+> Requires non compressed file
 > * **Function>>** : Run active function on current image
 > * **Pin Reference** : Pin current image to reference mode
 
