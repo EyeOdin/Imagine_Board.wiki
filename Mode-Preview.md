@@ -9,8 +9,9 @@ Preview mode is the Imagine Board main mode and it aims to display the image wit
 * **SHIFT + LMB ( drag )** : Camera Pan
 * **SHIFT + RMB ( drag )** : Camera Zoom
 * **CTRL + LMB** : Pagination image index ( tap on the top or bottom edge )
-* **CTRL + LMB ( drag )** : Pagination stylus image index ( press on center and drag horizontal or vertical ) ( tap for Camera Reset )
-* **CTRL + SHIFT + LMB ( drag )** : Pagination compressed image index ( press and drag horizontal or vertical ) ( compressed file )
+* **CTRL + LMB ( tap )** : Camera Reset
+* **CTRL + LMB ( drag )** : Pagination stylus image index ( press on center and drag horizontal or vertical )
+* **CTRL + SHIFT + LMB ( drag )** : Pagination compressed image index ( press and drag horizontal or vertical )
 * **ALT + LMB ( drag )** : Drag and drop file
 * **MMB ( drag )** : Camera Pan
 * **WHEEL** : Pagination image index
