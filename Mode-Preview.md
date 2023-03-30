@@ -1,5 +1,5 @@
 # Panel
-Preview mode is the Imagine Board main mode and it aims to display the image with the best resolution possible and readability. Preview mode is interchangeable with [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) mode as both display the same list at the same time. Preview is able to display Compressed ( after load ) and Animated files ( not video ).
+Preview mode is the Imagine Board main mode and it aims to display the image with the best resolution possible and readability. Preview mode is interchangeable with [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) mode as both display the same list at the same time. Preview is able to display Compressed and Animated files.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_001.png?raw=true)
 
@@ -55,16 +55,16 @@ Right click on the panel to access the following options
 <br/>
 
 # Batch Function>>
-Drag and drop a selection of Folders and or Files into the panel to apply the active Function>> to that selection. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function) for more information.
+Drag and drop a selection of Folders and or Files into the panel to apply the Function>> operation to that selection. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function) for more information.
 
 <br/>
 
 # Compressed Interface
-When a compressed file is selected, a compressed UI is displayed during the file check
+When a compressed file is selected, a compressed UI is displayed with the file check
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_comp_01.png?raw=true)
 
-* **Compressed Number** : Index number for compressed image index
+* **Compressed Number** : Number position for compressed image index
 * **Compressed Slider** : Slider position for compressed image index
 
 
@@ -84,8 +84,8 @@ When a animation file is selected, a animation UI is displayed
 
 # Mode Icons
 Preview mode options
-* **Folder** : LMB click to select the folder or RMB click to move up or down the folder tree
-* **Slide Show** : Creates a slideshow using the files on list
+* **Folder** : LMB - Search for a folder, RMB - Move up or down the folder tree
+* **Slide Show** : Creates a slideshow using the files on the list
 
 <br/>
 
