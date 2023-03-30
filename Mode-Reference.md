@@ -1,10 +1,10 @@
 # Panel
-Reference mode aims to hold a set of pins creating a custom board. Pins can be set from various sources with info displayed in [Sync](https://github.com/EyeOdin/imagine_board/wiki/Tab-Sync). Reference mode boards can be saved into Krita save files.
+Reference mode aims to hold a set of pins creating a custom board. Pins can be set from various sources and [Sync](https://github.com/EyeOdin/imagine_board/wiki/Tab-Sync) will display their status. Reference boards can be saved into Krita save files or independent `*.eo` files.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_003.png?raw=true)
 
 # Display Interaction
-* **LMB x1** : Pin - Select active pin ( during hold )
+* **LMB x1** : Board - None, Pin - Select active pin ( during hold )
 * **LMB x1 ( drag )** : Board - Box select, Pin - Simple transform ( move or scale )
 * **LMB x2** : None
 * **SHIFT + LMB ( drag )** : Camera Pan
@@ -37,12 +37,12 @@ Right click on the panel to access options relative to the element clicked
 > * **Select All** : Select all pins on the board
 > > Requires Pigment.O
 > > * **Pick Color** : Toggle on for LMB press to pick colors from the widget
-> * **Rebase** : Reload all sync pins
+> * **Rebase** : Reload all pins for synchronization
 > * **Delete** : Delete all pins from the board
 
 > ## Pin
 > > Requires Image Pin
-> > * **Zoom Pin** : Amplify image pin ( not affected by Edits )
+> > * **Zoom Pin** : Amplify image pin ( no Edit )
 > > * **Analyze Color** : Send image path to Pigment.O for analysis
 > > * **Greyscale** : Toggle greyscale display
 > > * **Flip Horizontal** : Toggle flip horizontal display
@@ -66,7 +66,7 @@ Right click on the panel to access options relative to the element clicked
 <br/>
 
 # Drop References
-Drag and drop a selection of files into the panel point to hold them as a pinned references on the board. A triangle is displayed when a drop is detected.
+Drag and drop a selection of Folders and or Files into the panel to apply the Function>> operation to that selection. A triangle is displayed when a drop is detected. Image files are added to the board as image Pins.
 
 <br/>
 
