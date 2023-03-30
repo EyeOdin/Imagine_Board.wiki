@@ -22,7 +22,7 @@ Check the settings in the [Reference](https://github.com/EyeOdin/imagine_board/w
 
 <br/>
 
-## Annotations
+# Annotations
 Saving and loading data from [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview), [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) and [Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode-Reference) mode.
 * **Auto Save to KRA** : When saving a KRA document data will be save into it
 * **Load from KRA** : load data from a KRA document
