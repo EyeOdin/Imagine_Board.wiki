@@ -1,5 +1,5 @@
 # Panel
-Preview mode is the Imagine Board main mode and it aims to display the image with the best resolution possible and readability. Preview mode is interchangeable with [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) mode as both display the same list at the same time. Preview is able to display Compressed and Animated files ( not video ).
+Preview mode is the Imagine Board main mode and it aims to display the image with the best resolution possible and readability. Preview mode is interchangeable with [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) mode as both display the same list at the same time. Preview is able to display Compressed ( after load ) and Animated files ( not video ).
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_001.png?raw=true)
 
@@ -39,8 +39,8 @@ Right click on the panel to access the following options
 > * **View Grayscale** : Toggle on for a grayscale display
 > * **Flip Horizontal** : Toggle on to mirror the image horizontally
 > * **Flip Vertical** : Toggle on to mirror the image vertically
-> * **Clip Image** : Creates a section to clip when using "Insert Layer", "Insert Reference" or "Pin Reference"
-> * **Rotate Image** : Rotates a image ( optional save after )
+> * **Clip Image** : Creates a section that clips ( Pin Reference, Insert Layer and Insert Reference )
+> * **Rotate Image** : Rotates a image with optional save after
 
 > Requires a animated image
 > * **Export Current Frame** : The frame currently in display will be exported and saved next to the source file
@@ -55,7 +55,7 @@ Right click on the panel to access the following options
 <br/>
 
 # Batch Function>>
-Drag and drop a selection of folders and or files into the panel to apply the active Function>> to that selection regardless of source. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function) for more information.
+Drag and drop a selection of Folders and or Files into the panel to apply the active Function>> to that selection. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function) for more information.
 
 <br/>
 
