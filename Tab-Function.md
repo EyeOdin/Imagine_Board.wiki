@@ -1,5 +1,5 @@
 # Settings
-Function>> tab sets a preset operation to be used multiple times and in batch to multiple files while retaining a easy to setup process. It does file management operations to organize image files in order to create better filtering by using a standard naming convention.
+Function>> sets a preset operation to be used various times for multiple files with a easy setup process. It does file management operations to image files in order to promote better organization and filtering by using a standard naming convention.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_007.png?raw=true)
 
@@ -11,14 +11,14 @@ Function>> tab sets a preset operation to be used multiple times and in batch to
 <br/>
 
 # Source
-* **Path** : Set a valid path to a folder or file to be the source image objects for the operation
+* **Path** : Set a valid path to a Folder or File to be the source of image objects for the operation
 
 # Operation
 * **Operation** : Input preset operation
-* **String** : Input keywords and select the ones for key/rename operations
-* **Number** : Input starting number for order operations
+* **String** : Input strings and select for key/rename operations
+* **Number** : Input number for order operations
 * **Destination** : Set a valid path to a folder to receive files for save operations
-* **Info** : Display current/last operation results
+* **Info** : Display current/last operation results ( found, index, total )
 * **Progress Bar** : Display current operation progress
 
 ## Operations
@@ -39,7 +39,7 @@ Function>> tab sets a preset operation to be used multiple times and in batch to
 <br/>
 
 # How to Run a Function>>
-Select the settings of the function operation you want to run then do one of the following:
-* Context menu of a image and select "Function>>"
-* Drag and Drop a set of folders and or Files into the "Preview" or "Grid" panel
+Select the settings for the function operation and then do one of the following:
 * Set a valid path to "Source Path" and press ">>"
+* Context menu of a image and select "Function>>"
+* Drag and Drop a set of Folders and or Files into the "Preview" or "Grid" panel
