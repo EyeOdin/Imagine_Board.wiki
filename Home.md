@@ -37,4 +37,4 @@ When color picking Imagine Board will send the color directly to Pigment.O for c
 <br/>
 
 # Supported File Formats
-kra, krz, ora, bmp, gif (preview), jpg, jpeg, png, pbm, pgm, ppm, xbm, xpm, tiff, psd, webp (preview), svg, svgz, zip (preview)
+kra, krz, ora, bmp, gif (preview), jpg, jpeg, png, pbm, pgm, ppm, xbm, xpm, tiff, jfif, psd, webp (preview), svg, svgz, zip (preview)
