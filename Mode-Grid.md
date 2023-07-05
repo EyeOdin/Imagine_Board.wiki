@@ -1,5 +1,5 @@
 # Panel
-Grid mode aims to display a set of images in grid fashion. Grid mode is interchangeable with [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview) mode as both display the same list at the same time.
+Grid mode aims to display a set of images in a dynamic grid fashion. Grid mode is interchangeable with [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview) mode as both display the same list at the same time.
 
 ![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_002.png?raw=true)
 
