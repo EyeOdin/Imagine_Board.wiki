@@ -1,5 +1,6 @@
-## Introduction
-Instaling Krita plugins can be done using two methods.
+# Introduction
+
+Installing Krita plugins can be done using two methods.
 
 One of them uses a native Krita plugin "Python Plugin Importer" that handles everything but requires some restarts to have everything put into place and is the recommend method to be used however it does not work all the time.
 
@@ -8,7 +9,7 @@ When the plugin method does not work I suggest using the manual method but it in
 After importing the plugin into your resource folder using one of the two above methods an activation is required.
 
 
-## Python Plugin Importer
+# Python Plugin Importer
 
 Activating the "Python Plugin Importer" plugin (if disabled) : `Settings > Python Plugin Manager > check "Python Plugin Importer" > restart Krita.`
 
@@ -19,7 +20,8 @@ This will open up two methods of installation and which one you use is optional.
 2. `Import Python Plugin from Web > paste "zip/github hyperlink" > restart Krita`
 
 
-## Manual Import
+# Manual Import
+
 The manual method requires you to have the plugin zip file on disk.
 
 Open the resource folder : `Settings > Manage Resources > Open Resource Folder > Close Krita`
@@ -28,7 +30,8 @@ Since we are installing a python plugin open the `pykrita` folder and unpack the
 
 Plugin zip contents include a file `plugin_name.desktop` and a folder `plugin_name`.
 
-## Activating Plugins
+# Activating Plugins
+
 Activation : `Settings > Python Plugin Manager > check "plugin_name" > restart Krita.`
 
 Depending on the type of plugin installed do one of the following next.
