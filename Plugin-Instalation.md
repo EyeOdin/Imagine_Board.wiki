@@ -8,6 +8,7 @@ When the plugin method does not work I suggest using the manual method but it in
 
 After importing the plugin into your resource folder using one of the two above methods an activation is required.
 
+<br/>
 
 # Python Plugin Importer
 
@@ -19,6 +20,7 @@ This will open up two methods of installation and which one you use is optional.
 1. `Import Python Plugin from File > select "zip file from disk" > restart Krita`
 2. `Import Python Plugin from Web > paste "zip/github hyperlink" > restart Krita`
 
+<br/>
 
 # Manual Import
 
@@ -29,6 +31,8 @@ Open the resource folder : `Settings > Manage Resources > Open Resource Folder >
 Since we are installing a python plugin open the `pykrita` folder and unpack the zip files inside with no sub-folders.
 
 Plugin zip contents include a file `plugin_name.desktop` and a folder `plugin_name`.
+
+<br/>
 
 # Activating Plugins
 
