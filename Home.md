@@ -2,10 +2,9 @@
 
 Imagine Board displays and organizes images to inspire the imagination.
 
+<br/>
 
-It has three main modes [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview), [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) and [Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode-Reference). It acts as bridge between Krita and the images in the drive.
-
-# Default State
+# Interface
 
 After instalation the docker will present itself empty. Connect to an image source to display.
 
@@ -14,10 +13,6 @@ After instalation the docker will present itself empty. Connect to an image sour
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_b002.png)
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_b003.png)
-
-<br/>
-
-# User Interface
 
 * **Panel** : Display image Panel in various modes
 * **Progress** : Operation progress
