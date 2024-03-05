@@ -23,8 +23,8 @@ After instalation the docker will present itself empty. Connect to an image sour
 * **Icons** : Mode specific functions
 * **Search** (P/G) : Filter results using positive and negative keywords ( after "not" keywords are negative )
 * **Number** : Numerical values
-    * **Preview / Grid** : Index and Amount value
-    * **Reference** : Zoom and Amount value
+    * **Preview / Grid** : Index and Amount
+    * **Reference** : Zoom and Amount
 * **Settings** : Opens the settings dialog
 
 <br/>
@@ -34,15 +34,15 @@ After instalation the docker will present itself empty. Connect to an image sour
 Various options that affect Imagine Board.
 
 * **[Tab Display](https://github.com/EyeOdin/imagine_board/wiki/Tab-Display)** : Display options for each mode
-* **[Tab Function](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function)** : Settings for the Function operation script
-* **[Tab Python](https://github.com/EyeOdin/imagine_board/wiki/Tab-Python)** : Operation Python text display
+* **[Tab Function](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function)** : Function operation and options
+* **[Tab Python](https://github.com/EyeOdin/imagine_board/wiki/Tab-Python)** : Select and edit python script operation
 * **[Tab System](https://github.com/EyeOdin/imagine_board/wiki/Tab-System)** : System options
 
 <br/>
 
 # Color Picker
 
-When using the **Color Picker** Imagine Board will send the color directly to Pigment.O for color managment. However if the plugin is not present on the system it sends color information in RGB space only and will be marked as **Picker [RGB]**.
+When using the **Color Picker** Imagine Board will send the color directly to [Pigment.O](https://github.com/EyeOdin/Pigment.O) for color managment. However if the plugin is not present on the system it sends color information in RGB space only and will be marked as **Picker [RGB]**.
 
 <br/>
 
