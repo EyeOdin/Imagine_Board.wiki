@@ -6,7 +6,7 @@ Preview is the default display method. This mode aims to display images with the
 
 # Interaction
 
-* **LMB** : Neutral clik
+* **LMB** : Neutral click
     * **LMB x1** : None
     * **LMB x2** : Change to Grid mode
     * **Picker** : Pixel color
