@@ -95,6 +95,8 @@ Compressed files trigger an compressed interface
 
 Preview mode options
 
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_i001.png)
+
 * **Folder** : Folder display options
     * **LMB** : Open file explorer dialog to select folder
     * **RMB** : Open menu to change into a nearby folder
