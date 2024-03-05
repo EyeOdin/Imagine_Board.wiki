@@ -6,7 +6,7 @@ Grid displays images in a dynamic fashion in order to use the available space ef
 
 # Interaction
 
-* **LMB** : Neutral clik
+* **LMB** : Neutral click
     * **LMB x1** : Select image index
     * **LMB x2** : Change to Preview mode
     * **Picker** : Pixel color
