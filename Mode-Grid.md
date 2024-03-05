@@ -1,59 +1,52 @@
-# Panel
-Grid mode aims to display a set of images in a dynamic grid fashion. Grid mode is interchangeable with [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview) mode as both display the same list at the same time.
+# Mode Grid
 
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_002.png?raw=true)
+Grid displays images in a dynamic fashion in order to use the available space efficiently. Preview and Grid mode are connected.
 
-# Display Interaction
-* **LMB x1** : Display file `name.extension`
-* **LMB x2** : Change to Preview Mode
-* **CTRL + LMB** : Pagination grid line ( tap on the top or bottom edge )
-* **CTRL + LMB** : Pagination stylus grid line ( tap on center and drag vertically )
-* **ALT + LMB** : Drag and drop file
-* **WHEEL** : Pagination grid line
-* **SHORTCUTS** : Pagination grid line
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_d002.png)
+
+# Interaction
+
+* **LMB** : Neutral clik
+    * **LMB x1** : Select image index
+    * **LMB x2** : Change to Preview mode
+    * **Picker** : Pixel color
+* **MMB + Wheel** : Pagination increment
+* **RMB** : Context menu
+* **CTRL + Drag** : Pagination increment ( vertical )
+* **ALT + Drag** : Drag and Drop image
+* **Browse Minus / Plus** : Pagination increment
 
 <br/>
 
 # Context Menu
-Right click on the panel to access the following options
 
-> Requires non compressed file
-> * **Function>>** : Run active function on current image
-> * **Pin Reference** : Pin current image to reference mode
+Right click on the panel to access the following menu options.
 
-* **File Location** : Open file location inside the operating system
-
-> Requires Pigment.O
-> * **Pick Color** : Toggle on for LMB press to pick colors from the widget
-> * **Analyze Color** : Send image path to Pigment.O for analysis
-
-* **New Document** : Opens image as a new document
-> Requires a active document
-> * **Insert Layer** : Inserts image as a new layer on canvas
-> * **Insert Reference** : Inserts image as a new reference on canvas
-
-<br/>
-
-# Batch Function>>
-Drag and drop a selection of Folders and or Files into the panel to apply the Function>> operation to that selection. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function) for more information.
+* **Function>>** : Run the active Function operation on the display image
+* **Pin Reference** : Send display image to Reference mode
+* **Full Screen** : Maximizes Imagine Board
+* **File** : File options
+    * **File Location** : Highlight file location in the operating system
+    * **Copy Path** : Copy to the Clipboard the file location
+* **Color** : Color options
+    * **Picker** : Toggle color picker state ( LMB to pick color )
+    * **Analyze** : Send image into [Pigment.O](https://github.com/EyeOdin/Pigment.O) to be analyzed
+* **Insert** : Insert Options
+    * **Document** : Image as a new document
+    * **Layer** : Image as a new layer
+    * **Reference** : Image as a new reference
 
 <br/>
 
 # Mode Icons
-Grid mode options
-* **Folder** : LMB click to select the folder or RMB click to move up or down the folder tree
-* **Thumbnail Cache** : Run thread to pre-cache thumbnails on the list to allow faster browsing
 
-<br/>
+Preview mode options
 
-# Settings
-User adjusted options
-* **Thumbnail Fit Ratio** : Fit the whole image inside the available thumbnail space
-* **Thumbnail Smooth Scale** : Smooth scaling method when displaying thumbnails ( slower )
-* **Size U** : Number of horizontal grid divisions
-* **Size V** : Number of vertical grid divisions
-* **Cache Load** : When a index change is made LOAD images into cache that are up to X amount of images afar to each side of the display grid ( small numbers )
-* **Cache Clean** : When a index change is made CLEAN images from cache that are further than X amount of images afar to each side of the display grid ( big numbers as ram allows )
-* **Thread Images** : When activated LOAD images with a pre-cache request that are up to X amount of images afar to each side of the display grid ( big numbers as ram allows)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_i001.png)
+
+* **Folder** : Folder display options
+    * **LMB** : Open file explorer dialog to select folder
+    * **RMB** : Open menu to change into a nearby folder
+* **Slide Show** : Play or pause the slideshow display of the active list
 
 <br/>
