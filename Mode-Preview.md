@@ -67,7 +67,7 @@ Right click on the panel to access the following menu options.
 
 Animation files will trigger an animation interface
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_a001.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_d001a.png)
 
 * **Frame Count** : Displays the current frame and total frames
 * **Frame Back** : Increment one frame backwards
@@ -81,7 +81,7 @@ Animation files will trigger an animation interface
 
 Compressed files trigger an compressed interface
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_c001.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_d001c.png)
 
 * **Image Count** : Displays the current image and total images
 * **Image Back** : Increment one image backwards
