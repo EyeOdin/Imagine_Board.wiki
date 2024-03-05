@@ -40,7 +40,7 @@ Right click on the panel to access the following menu options.
 
 # Mode Icons
 
-Preview mode options
+Grid mode options
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_i001.png)
 
