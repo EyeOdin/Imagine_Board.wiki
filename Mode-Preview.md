@@ -1,98 +1,103 @@
-# Panel
-Preview mode is the Imagine Board main mode and it aims to display the image with the best possible resolution and readability. Preview mode is interchangeable with [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) mode as both display the same list at the same time. Preview is able to display Compressed and Animated files.
+# Mode Preview
 
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_001.png?raw=true)
+Preview is the default display method. This mode aims to display images with the best possible resolution for the available space. Preview and Grid mode are connected.
 
-# Display Interaction
-* **LMB x1** : Display file `name.extension`
-* **LMB x2** : Change to Grid mode
-* **SHIFT + LMB ( drag )** : Camera Pan
-* **SHIFT + RMB ( drag )** : Camera Zoom
-* **CTRL + LMB** : Pagination image index ( tap on the top or bottom edge )
-* **CTRL + LMB ( tap )** : Camera Reset ( press on center )
-* **CTRL + LMB ( drag )** : Pagination stylus image index ( press on center and drag horizontal or vertical )
-* **CTRL + SHIFT + LMB ( drag )** : Pagination compressed image index ( press and drag horizontal or vertical )
-* **ALT + LMB ( drag )** : Drag and drop file
-* **MMB ( drag )** : Camera Pan
-* **WHEEL** : Pagination image index
-* **SHIFT + WHEEL** : Camera Zoom
-* **( CTRL or CTRL+SHIFT ) + WHEEL** : Pagination image index ( compressed file )
-* **SHORTCUTS** : Pagination image index ( with compressed file will paginate compressed only )
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_d001.png)
+
+# Interaction
+
+* **LMB** : Neutral clik
+    * **LMB x1** : None
+    * **LMB x2** : Change to Grid mode
+    * **Picker** : Pixel color
+* **MMB** : Mix options
+    * **MMB + Drag** : Camera Pan
+    * **MMB + Wheel** : Pagination increment
+* **RMB** : Context menu
+* **SHIFT** : Camera options
+    * **SHIFT + LMB** : Camera Pan
+    * **SHIFT + RMB** : Camera Zoom
+* **CTRL** :
+    * **CTRL + Click** : Camera reset
+    * **CTRL + Drag** : Pagination increment ( horizontal and vertical )
+* **ALT + Drag** : Drag and Drop image
+* **Browse Minus / Plus** : Pagination increment
 
 <br/>
 
 # Context Menu
-Right click on the panel to access the following options
 
-> Requires non compressed file
-> * **Function>>** : Run active function on current image
-> * **Pin Reference** : Pin current image to reference mode ( affected by clip )
+Right click on the panel to access the following menu options.
 
-* **File Location** : Open file location inside the operating system
-* **Random Index** : Select a random image index from the current list
-* **Copy** : Copy the "File Name", "Path Directory" or "Path Full" string to the clipboard
-
-> Requires Pigment.O
-> * **Pick Color** : Toggle on for LMB press to pick colors from the widget
-> * **Analyze Color** : Send image path to Pigment.O for analysis
-
-> Requires a static image
-> * **View Grayscale** : Toggle on for a grayscale display
-> * **Flip Horizontal** : Toggle on to mirror the image horizontally
-> * **Flip Vertical** : Toggle on to mirror the image vertically
-> * **Clip Image** : Creates a section that clips ( Pin Reference, Insert Layer and Insert Reference )
-> * **Rotate Image** : Rotates a image with optional save after
-
-> Requires a animated image
-> * **Export Current Frame** : The frame currently in display will be exported and saved next to the source file
-> * **Export All Frames** : All frames will be exported and saved next to the source file
-
-> Requires non compressed file
-> * **New Document** : Opens image as a new document
-> > Requires a active document
-> > * **Insert Layer** : Inserts image as a new layer on canvas ( affected by clip )
-> > * **Insert Reference** : Inserts image as a new reference on canvas ( affected by clip )
-
-<br/>
-
-# Batch Function>>
-Drag and drop a selection of Folders and or Files into the panel to apply the Function>> operation to that selection. A triangle is displayed when a drop is detected. Read [Function>>](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function) for more information.
-
-<br/>
-
-# Compressed Interface
-When a compressed file is selected, a compressed UI is displayed with the file check
-
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_comp_01.png?raw=true)
-
-* **Compressed Number** : Number position for compressed image index
-* **Compressed Slider** : Slider position for compressed image index
-
+* **Function>>** : Run the active Function operation on the display image
+* **Pin Reference** : Send display image to Reference mode
+* **Random Index** : Select random display index
+* **Clip Image** : Creates a highlight box to clip image ( Drag&Drop, Color Insert, Insert Document, Insert Layer and Insert Reference )
+* **Full Screen** : Maximizes Imagine Board
+* **File** : File options
+    * **File Location** : Highlight file location in the operating system
+    * **Copy Path** : Copy to the Clipboard the file location
+    * **Information** : File image data
+        * **Directory** : File Directory
+        * **Name** : File name
+        * **Time** : File Modification Date
+        * **Size** : File Size
+        * **Dimensions** : File image Dimensions
+* **Animation** : Animation file options
+    * **Export One Frame** : Export one frame
+    * **Export All Frames** : Exports all frames
+* **Compressed** : Compressed file options
+    * **Export One** : Export one file
+* **Edit** : Edit options
+    * **View Grayscale** : Toggle image display in Grayscale
+    * **Flip Horizontal** : Toggle image display fliped horizontally
+    * **Flip Vertical** : Toggle image display fliped vertically
+    * **Reset** : Reset all edit options
+* **Color** : Color options
+    * **Picker** : Toggle color picker state ( LMB to pick color )
+    * **Analyze** (Clip) : Send image into [Pigment.O](https://github.com/EyeOdin/Pigment.O) to be analyzed
+* **Insert** : Insert Options
+    * **Document** (Clip) : Image as a new document
+    * **Layer** (Clip) : Image as a new layer
+    * **Reference** (Clip) : Image as a new reference
 
 <br/>
 
 # Animation Interface
-When a animation file is selected, a animation UI is displayed
 
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_anim_01.png?raw=true)
+Animation files will trigger an animation interface
 
-* **Frame Display** : Displays current and total amount of frames
-* **Frame Back** : When paused goes one frame back ( can pause )
-* **Play/Pause** : Toggles between play and pause state
-* **Frame Forward** : When paused goes one frame forward ( can pause )
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_a001.png)
+
+* **Frame Count** : Displays the current frame and total frames
+* **Frame Back** : Increment one frame backwards
+* **Play / Pause** : Play and Pause animation cycle
+* **Frame Forward** : Increment one frame forwards
+* **Frame Slider** : Select frame with a slider
+
+<br/>
+
+# Compressed Interface
+
+Compressed files trigger an compressed interface
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_c001.png)
+
+* **Image Count** : Displays the current image and total images
+* **Image Back** : Increment one image backwards
+* **Play / Pause** : None
+* **Image Forward** : Increment one image forwards
+* **Image Slider** : Select image with a slider
 
 <br/>
 
 # Mode Icons
+
 Preview mode options
-* **Folder** : LMB - Search for a folder, RMB - Move up or down the folder tree
-* **Slide Show** : Creates a slideshow using the files on the list
 
-<br/>
-
-# Settings
-User adjusted options
-* **Slideshow Method** : "Linear" uses the list order, while "Random" creates a random order with no repetition
-* **Slideshow Interval** : Time spend on each image measured in hh:mm:ss
+* **Folder** : Folder display options
+    * **LMB** : Open file explorer dialog to select folder
+    * **RMB** : Open menu to change into a nearby folder
+* **Slide Show** : Play or pause the slideshow display of the active list
 
 <br/>
