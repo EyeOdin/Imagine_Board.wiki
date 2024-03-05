@@ -1,86 +1,97 @@
-# Panel
-Reference mode aims to hold a set of pins creating a custom board. Pins can be set from various sources and [Sync](https://github.com/EyeOdin/imagine_board/wiki/Tab-Sync) will display their status. Reference boards can be saved into Krita save files or independent `*.eo` files.
+# Mode Reference
 
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_003.png?raw=true)
+Reference creates boards from various sources. An independant mode that can act as a favorites list from the computer or the internet. 
 
-# Display Interaction
-* **LMB x1** : Board - None, Pin - Select active pin ( during hold )
-* **LMB x1 ( drag )** : Board - Box select, Pin - Simple transform ( move or scale )
-* **LMB x2** : None
-* **SHIFT + LMB ( drag )** : Camera Pan
-* **SHIFT + RMB ( drag )** : Camera Zoom
-* **CTRL + LMB** : Board - Box select, Pin - Select or deselect
-* **ALT + LMB ( drag )** : Pin - Drag and drop active pin
-* **SHIFT + CTRL + LMB ( drag )** : Board - Box select, Pin - complex transform ( rotate or clip )
-* **MMB ( drag )** : Camera Pan
-* **WHEEL** : Camera Zoom
-* **SHORTCUTS** : Undo and redo
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_d003.png)
 
-# Pixmap Transform
-Each pin are composed by nodes that become blue when activated
+# Interaction
 
-> Neutral ( simple transform )
-> * **Empty** : Move ( snaps )
-> * **Corners** : Scale ( snaps with mouse close )
-
-> SHIFT + CTRL ( complex transform )
-> * **Center** : Rotate ( snaps to fixed angles )
-> * **Edges** : Clip ( no snapping )
+* **LMB** : Active Pin select
+    * **PIN + LMB + Drag** : Pin Move ( snaps with CTRL / SHIFT / ALT )
+    * **NONE + LMB + Drag** : Box Select
+* **MMB** : Active Pin select
+    * **MMB + Drag** : Camera Pan
+    * **MMB + Wheel** : Camera Zoom
+* **RMB** : Context Menu
+* **SHIFT** : Camera options
+    * **SHIFT + LMB + Drag** : Camera Pan
+    * **SHIFT + RMB + Drag** : Camera Zoom
+* **CTRL** : Selection options
+    * **PIN + CTRL + Click** : Pin Select Toggle
+    * **CTRL + LMB + Drag** : Box Select
+    * **CTRL + RMB + Drag** : Box Deselect
+    * **CTRL + LMB x2** : Select all
+    * **CTRL + RMB x2** : Deselect all
+* **ALT** : Drag and Drop options
+    * **PIN + ALT + Click + Drag** : Pin image Drag and Drop
+* **CTRL + SHIFT** : Pin Transform ( Pins with image and text behave different )
+    * **CTRL + SHIFT + LMB + Drag + NODE_OUTSIDE** : Pin Scale ( snaps with cursor over node )
+    * **CTRL + SHIFT + LMB + Drag + NODE_CENTER** : Pin Rotate ( snaps always )
+* **CTRL + SHIFT + ALT + LMB** : Pin Preview
+* **Browse Minus / Plus** : None
+* **Drop Image In** : Defaults to insert Pin image
 
 <br/>
 
 # Context Menu
-Right click on the panel to access options relative to the element clicked
 
-> ## Board
-> * **Insert Text** : Create a Pin with text
-> * **Select All** : Select all pins on the board
-> > Requires Pigment.O
-> > * **Pick Color** : Toggle on for LMB press to pick colors from the widget
-> * **Rebase** : Reload all pins for synchronization
-> * **Delete** : Delete all pins from the board
-
-> ## Pin
-> > Requires Image Pin
-> > * **Zoom Pin** : Amplify image pin ( no Edit )
-> > * **Analyze Color** : Send image path to Pigment.O for analysis
-> > * **Greyscale** : Toggle greyscale display
-> > * **Flip Horizontal** : Toggle flip horizontal display
-> > * **Flip Vertical** : Toggle flip vertical display
-> > * **New Path** : Assign a new file path
->
-> > Requires Text Pin
-> > * **Text Edit** : Edit the text message
-> > * **Label Color** : Edit the text highlight color with a HEX code
->
-> * **Delete** : Delete pin from the board
-
-> ## Selection
-> * **Pack** : Pack the selection with various methods (Area, Perimeter, Ratio, Class) and (Line and Column)
-> * **Label Color** : Edit the text highlight color with a HEX code
-> * **Delete** : Delete selected pins from the board
-
-> ## Zoom
-> * **Close** : Close image pin amplification
-
-<br/>
-
-# Drop References
-Drag and drop a selection of Folders and or Files into the panel to apply the Function>> operation to that selection. A triangle is displayed when a drop is detected. Image files are added to the board as image Pins.
+* **Board Fit** : Fits all Pins to the available space
+* **Insert Pin** : Input image URL to insert Pin
+* **Full Screen** : Maximizes Imagine Board
+* **Label** : Label options
+    * **Create** : Create a Text Pin
+    * **Edit** : Open the Text Pin Interface
+* **Pin** : Pin options
+    * **File Location** : Highlight file location in the operating system
+    * **Copy Path** : Copy to the Clipboard the file location
+    * **Save To** : Save Pin image to location
+* **Pack** : Pack selected pins to a given algorithm
+    * **Linear Grid** : Simple grid ( recommended )
+    * **Linear Row** : Single Row
+    * **Linear Column** : Single Column
+    * **Linear Pile** : One Pile
+    * **Optimal Area** : Sort by Area
+    * **Optimal Perimeter** : Sort by Perimeter
+    * **Optimal Ratio** : Sort by Ratio
+    * **Optimal Class** : Sort by Class
+* **Reset** : Reset transformation options
+    * **Rotation** : Reset Rotations of selected pins
+    * **Scale** : Reset Scale of selected pins
+* **Edit** : Edit options
+    * **View Grayscale** : Toggle image display in Grayscale
+    * **Flip Horizontal** : Toggle image display fliped horizontally
+    * **Flip Vertical** : Toggle image display fliped vertically
+    * **Reset** : Reset all edit options
+* **Color** : Color options
+    * **Picker** : Toggle color picker state ( LMB to pick color )
+    * **Analyze** : Send image into [Pigment.O](https://github.com/EyeOdin/Pigment.O) to be analyzed
+* **Insert** : Insert Options
+    * **Document** : Image as a new document
+    * **Layer** : Image as a new layer
+    * **Reference** : Image as a new reference
+* **Rebase** : Search selected pins in another location
+* **Delete** : Delete selected pins
 
 <br/>
 
 # Mode Icons
+
 Reference mode options
-* **Undo** : Undo camera and pixmap transformation from history
-* **Redo** : Redo camera and pixmap transformation from history
 
-<br/>
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_i003.png)
 
-# Settings
-User adjusted options
-* **Import Original Size** : Import images with original dimensions
-* **Import Limit** : Limits all imports to not exceed a given dimension
-* **Undo Size** : Number of allowed history steps
+* **Stop** : Stop packing process while organizing
+* **Link** : Link board options and toggle state
+    * **Toggle True** : Auto-Load KRA boards into EO file
+    * **Toggle False** : None
+    * **File** : EO board file options ( minimum one file is recomended )
+        * **New** : Create a new EO board file
+        * **Open** : Open a EO board file
+        * **Save As** : Save EO board as 
+        * **Export** : Export board into a single EO file without dependencys
+        * **Download** : Export all pin images to a location
+    * **Link** : KRA board file options
+        * **Load** : Load KRA board into EO file
+        * **Save** : Save EO board into KRA file
 
 <br/>
