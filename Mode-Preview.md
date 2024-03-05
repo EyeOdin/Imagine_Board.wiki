@@ -19,9 +19,10 @@ Preview is the default display method. This mode aims to display images with the
     * **SHIFT + RMB** : Camera Zoom
 * **CTRL** :
     * **CTRL + Click** : Camera reset
-    * **CTRL + Drag** : Pagination increment ( horizontal and vertical )
-* **ALT + Drag** : Drag and Drop image
+    * **CTRL + Click + Drag** : Pagination increment ( horizontal and vertical )
+* **ALT + Click + Drag** : Drag and Drop image
 * **Browse Minus / Plus** : Pagination increment
+* **Drop Image In** : Defaults to display image
 
 <br/>
 
