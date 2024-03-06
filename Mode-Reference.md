@@ -1,14 +1,15 @@
 # Mode Reference
 
-Reference creates boards from various sources. An independant mode that can act as a favorites list from the computer or the internet. 
+Reference creates boards from various sources. An independant mode that can act as a favorite list while linking to the illustration, files or internet.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_d003.png)
 
 # Interaction
 
 * **LMB** : Active Pin select
-    * **PIN + LMB + Drag** : Pin Move ( snaps with CTRL / SHIFT / ALT )
-    * **NONE + LMB + Drag** : Box Select
+    * **[PIN] LMB + Drag** : Pin Move ( snaps with CTRL / SHIFT / ALT )
+    * **[NONE] LMB + Drag** : Box Select
+    * **[Picker]** : Pixel color
 * **MMB** : Active Pin select
     * **MMB + Drag** : Camera Pan
     * **MMB + Wheel** : Camera Zoom
@@ -17,16 +18,16 @@ Reference creates boards from various sources. An independant mode that can act 
     * **SHIFT + LMB + Drag** : Camera Pan
     * **SHIFT + RMB + Drag** : Camera Zoom
 * **CTRL** : Selection options
-    * **PIN + CTRL + Click** : Pin Select Toggle
+    * **[PIN] CTRL + Click** : Pin Select Toggle
     * **CTRL + LMB + Drag** : Box Select
     * **CTRL + RMB + Drag** : Box Deselect
     * **CTRL + LMB x2** : Select all
     * **CTRL + RMB x2** : Deselect all
 * **ALT** : Drag and Drop options
-    * **PIN + ALT + Click + Drag** : Pin image Drag and Drop
-* **CTRL + SHIFT** : Pin Transform ( Pins with image and text behave different )
-    * **CTRL + SHIFT + LMB + Drag + NODE_OUTSIDE** : Pin Scale ( snaps with cursor over node )
-    * **CTRL + SHIFT + LMB + Drag + NODE_CENTER** : Pin Rotate ( snaps always )
+    * **[PIN] ALT + Click + Drag** : Drag&Drop Pin image
+* **CTRL + SHIFT** : Pin Transform ( Image and Text Pins behave different )
+    * **[NODE_OUTSIDE] CTRL + SHIFT + LMB + Drag** : Pin Scale ( snaps with cursor over node )
+    * **[NODE_CENTER] CTRL + SHIFT + LMB + Drag** : Pin Rotate ( snaps always )
 * **CTRL + SHIFT + ALT + LMB** : Pin Preview
 * **Browse Minus / Plus** : None
 * **Drop Image In** : Defaults to insert Pin image
@@ -34,6 +35,8 @@ Reference creates boards from various sources. An independant mode that can act 
 <br/>
 
 # Context Menu
+
+Right click on the panel to access the following menu options.
 
 * **Board Fit** : Fits all Pins to the available space
 * **Insert Pin** : Input image URL to insert Pin
@@ -44,7 +47,7 @@ Reference creates boards from various sources. An independant mode that can act 
 * **Pin** : Pin options
     * **File Location** : Highlight file location in the operating system
     * **Copy Path** : Copy to the Clipboard the file location
-    * **Save To** : Save Pin image to location
+    * **Save To** : Save Pin image to given location
 * **Pack** : Pack selected pins to a given algorithm
     * **Linear Grid** : Simple grid ( recommended )
     * **Linear Row** : Single Row
@@ -76,20 +79,19 @@ Reference creates boards from various sources. An independant mode that can act 
 
 # Mode Icons
 
-Reference mode options
+Reference mode options.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_i003.png)
 
 * **Stop** : Stop packing process while organizing
-* **Link** : Link board options and toggle state
-    * **Toggle True** : Auto-Load KRA boards into EO file
-    * **Toggle False** : None
-    * **File** : EO board file options ( minimum one file is recomended )
+* **Link** : Toggle auto-load KRA boards and options
+    * **Link** (Checked) : Auto-loads KRA boards into EO file
+    * **File** : EO board file options ( recomendation of one file minimum )
         * **New** : Create a new EO board file
         * **Open** : Open a EO board file
-        * **Save As** : Save EO board as 
+        * **Save As** : Save board as a EO board file
         * **Export** : Export board into a single EO file without dependencys
-        * **Download** : Export all pin images to a location
+        * **Download** : Move / download all pin images to a given location
     * **Link** : KRA board file options
         * **Load** : Load KRA board into EO file
         * **Save** : Save EO board into KRA file
