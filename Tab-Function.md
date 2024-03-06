@@ -1,6 +1,6 @@
 # Tab Function>>
 
-Function will run an operation to a set of images. Images can come from a Source and be placed onto a Destination. Function will cycle over every image file presented and aapply the active operation. The main goal of Function is to help cataloging images to aim with sorting.
+Function is a image batch processor with the goal of sorting images by using a standard naming convention. Images can come from a Source and be placed onto a Destination. Function will cycle over every image file presented and apply the active operation.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_m002.png)
 
@@ -16,7 +16,7 @@ Function will run an operation to a set of images. Images can come from a Source
     * **Preview** : Preview panel behaviour ( Open image on folder and Run Function )
     * **Grid** : Grid panel behaviour ( Open image on folder and Run Function )
     * **Reference** : Reference panel behaviour ( Insert image pin and Run Function )
-* **Operation** : Select active operation
+* **Operation** : Active operation applied
     * **NONE** : None
     * **KEY_ADD** (S) : Rename an add a key word
     * **KEY_REPLACE** (S) : Rename by replacing the key words
@@ -44,4 +44,3 @@ Select the settings for the function operation and then do one of the following:
 # Naming Convention
 
 `Basename [ key1 key2 ... ].extension`
-
