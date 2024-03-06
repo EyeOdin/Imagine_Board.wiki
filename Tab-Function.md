@@ -1,10 +1,6 @@
 # Tab Function>>
 
-Function options.
-
-Function will run an operation to a set of images. Images can come from various Sources and be placed onto a Destination after the operation is completed. The operation will cycle over every image file in a array fashion.
-
-The main goal of Function is to help cataloging images
+Function will run an operation to a set of images. Images can come from a Source and be placed onto a Destination. Function will cycle over every image file presented and aapply the active operation. The main goal of Function is to help cataloging images to aim with sorting.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_m002.png)
 
@@ -48,4 +44,3 @@ Select the settings for the function operation and then do one of the following:
 # Naming Convention
 
 `Basename [ key1 key2 ... ].extension`
-
