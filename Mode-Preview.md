@@ -9,7 +9,7 @@ Preview is the default display method. This mode aims to display images with the
 * **LMB** : Neutral click
     * **LMB x1** : None
     * **LMB x2** : Change to Grid mode
-    * **Picker** : Pixel color
+    * **[Picker]** : Pixel color
 * **MMB** : Mix options
     * **MMB + Drag** : Camera Pan
     * **MMB + Wheel** : Pagination increment
@@ -18,9 +18,9 @@ Preview is the default display method. This mode aims to display images with the
     * **SHIFT + LMB** : Camera Pan
     * **SHIFT + RMB** : Camera Zoom
 * **CTRL** :
-    * **CTRL + Click** : Camera reset
+    * **CTRL + Click** : Camera Reset
     * **CTRL + Click + Drag** : Pagination increment ( horizontal and vertical )
-* **ALT + Click + Drag** : Drag and Drop image
+* **ALT + Click + Drag** : Drag&Drop image
 * **Browse Minus / Plus** : Pagination increment
 * **Drop Image In** : Defaults to display image
 
@@ -33,7 +33,7 @@ Right click on the panel to access the following menu options.
 * **Function>>** : Run the active Function operation on the display image
 * **Pin Reference** : Send display image to Reference mode
 * **Random Index** : Select random display index
-* **Clip Image** : Creates a highlight box to clip image ( Drag&Drop, Color Insert, Insert Document, Insert Layer and Insert Reference )
+* **Clip Image** : Toggle a highlight box to clip an image during an operation ( Drag&Drop, Color Insert, Insert Document, Insert Layer and Insert Reference )
 * **Full Screen** : Maximizes Imagine Board
 * **File** : File options
     * **File Location** : Highlight file location in the operating system
@@ -66,7 +66,7 @@ Right click on the panel to access the following menu options.
 
 # Animation Interface
 
-Animation files will trigger an animation interface
+Animation files will trigger an animation interface.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_d001a.png)
 
@@ -80,13 +80,13 @@ Animation files will trigger an animation interface
 
 # Compressed Interface
 
-Compressed files trigger an compressed interface
+Compressed files trigger an compressed interface. Displays images inside the compressed file.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_d001c.png)
 
-* **Image Count** : Displays the current image and total images
+* **Image Count** : Displays the current image name and path
 * **Image Back** : Increment one image backwards
-* **Play / Pause** : None
+* **Play / Pause** : Disabled
 * **Image Forward** : Increment one image forwards
 * **Image Slider** : Select image with a slider
 
@@ -94,13 +94,13 @@ Compressed files trigger an compressed interface
 
 # Mode Icons
 
-Preview mode options
+Preview mode options.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_i001.png)
 
 * **Folder** : Folder display options
     * **LMB** : Open file explorer dialog to select folder
     * **RMB** : Open menu to change into a nearby folder
-* **Slide Show** : Play or pause the slideshow display of the active list
+* **Slide Show** : Play or pause the slideshow of the active list
 
 <br/>
