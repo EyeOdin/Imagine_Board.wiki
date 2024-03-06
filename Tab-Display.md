@@ -8,7 +8,7 @@ Display mode options.
 
 * **List** : Image list for Preview and Grid ( Folder, Krita and Reference )
 * **Type** : Normal files or Krita backup files ( Normal and Backup~ )
-* **Sort** : Order of the elements in the list ( Local Aware, Name, Time, Size, Type, Unsorted, No Sort, Reversed and Ignore Case )
+* **Sort** : File order in the list ( Local Aware, Name, Time, Size, Type, Unsorted, No Sort, Reversed and Ignore Case )
 * **Insert** : Toggle image insert size ( Canvas fit and Original size )
 * **Scale** : Toggle image scaling method ( Fast and Smooth )
 
