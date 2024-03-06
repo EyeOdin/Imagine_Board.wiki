@@ -1,30 +1,27 @@
-# Settings
-Mode display and functionality settings.
+# Tab Display
 
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_004.png?raw=true)
+Display mode options.
 
-<br/>
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_m001.png)
 
-# Options
-* **UI Window** : Transparency of the docker when floating
-* **Insert Size** : Toggle Insert size from "Original" to "Fit to Document"
+# Items
 
-<br/>
+* **List** : Image list for Preview and Grid ( Folder, Krita and Reference )
+* **Type** : Normal files or Krita backup files ( Normal and Backup~ )
+* **Sort** : Order of the elements in the list ( Local Aware, Name, Time, Size, Type, Unsorted, No Sort, Reversed and Ignore Case )
+* **Insert** : Toggle image insert size ( Canvas fit and Original size )
+* **Scale** : Toggle image scaling method ( Fast and Smooth )
 
 # Preview
-Check the settings in the [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview) page.
+
+* **Slide-Show Order** : Display order ( Linear and Random )
+* **Slide-Show Time** : Time spent displaying each image
 
 # Grid
-Check the settings in the [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) page.
+
+* **Thumbnail Size** : Ideal thumbnail size in pixels
+* **Thumbnail Fit** : Toggle fit image to thumbnail space
 
 # Reference
-Check the settings in the [Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode-Reference) page.
 
-<br/>
-
-# Annotations
-Saving and loading data from [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview), [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) and [Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode-Reference) mode.
-* **Auto Save to KRA** : When saving a KRA document data will be save into it
-* **Load from KRA** : load data from a KRA document
-* **Auto Save to File** : Editing will save data into a file `*.imagine_board.eo` with the same name and location as the active document
-* **Load from File** : load data from a `*.imagine_board.eo` file
+* **Import** : Toggle Pin image insert dimensions ( Standard size and Original size )
