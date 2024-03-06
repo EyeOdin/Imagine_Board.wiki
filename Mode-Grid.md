@@ -9,11 +9,11 @@ Grid displays images in a dynamic fashion in order to use the available space ef
 * **LMB** : Neutral click
     * **LMB x1** : Select image index
     * **LMB x2** : Change to Preview mode
-    * **Picker** : Pixel color
+    * **[Picker]** : Pixel color
 * **MMB + Wheel** : Pagination increment
 * **RMB** : Context menu
-* **CTRL + Click + Drag** : Pagination increment ( vertical )
-* **ALT + Click + Drag** : Drag and Drop image
+* **CTRL + Click + Drag** : Pagination thumbnail increment ( vertical )
+* **ALT + Click + Drag** : Drag&Drop image
 * **Browse Minus / Plus** : Pagination increment
 * **Drop Image In** : Defaults to display image
 
@@ -41,13 +41,13 @@ Right click on the panel to access the following menu options.
 
 # Mode Icons
 
-Grid mode options
+Grid mode options.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_i001.png)
 
 * **Folder** : Folder display options
     * **LMB** : Open file explorer dialog to select folder
     * **RMB** : Open menu to change into a nearby folder
-* **Slide Show** : Play or pause the slideshow display of the active list
+* **Slide Show** : Play or pause the slideshow of the active list
 
 <br/>
