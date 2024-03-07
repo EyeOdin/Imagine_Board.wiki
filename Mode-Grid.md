@@ -9,12 +9,12 @@ Grid displays images in a dynamic fashion in order to use the available space ef
 * **LMB** : Neutral click
     * **LMB x1** : Select image index
     * **LMB x2** : Change to Preview mode
-    * **[Picker]** : Pixel color
+    * **[PICKER] LMB** : Pick pixel color
 * **MMB + Wheel** : Pagination increment
 * **RMB** : Context menu
-* **CTRL + Click + Drag** : Pagination thumbnail increment ( vertical )
+* **CTRL + Click + Drag** : Pagination increment by thumbnail size ( vertical )
 * **ALT + Click + Drag** : Drag&Drop image
-* **Browse Minus / Plus** : Pagination increment
+* **Browse Minus / Plus** : Pagination increment ( changes line )
 * **Drop Image In** : Defaults to display image
 
 <br/>
