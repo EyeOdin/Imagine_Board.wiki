@@ -9,7 +9,7 @@ Preview is the default display method. This mode aims to display images with the
 * **LMB** : Neutral click
     * **LMB x1** : None
     * **LMB x2** : Change to Grid mode
-    * **[Picker]** : Pixel color
+    * **[PICKER] LMB** : Pick pixel color
 * **MMB** : Mix options
     * **MMB + Drag** : Camera Pan
     * **MMB + Wheel** : Pagination increment
@@ -41,9 +41,9 @@ Right click on the panel to access the following menu options.
     * **Information** : File image data
         * **Directory** : File Directory
         * **Name** : File name
-        * **Time** : File Modification Date
+        * **Time** : File modification date
         * **Size** : File Size
-        * **Dimensions** : File image Dimensions
+        * **Dimensions** : File image dimensions
 * **Animation** : Animation file options
     * **Export One Frame** : Export one frame
     * **Export All Frames** : Exports all frames
@@ -57,7 +57,7 @@ Right click on the panel to access the following menu options.
 * **Color** : Color options
     * **Picker** : Toggle color picker state ( LMB to pick color )
     * **Analyze** (Clip) : Send image into [Pigment.O](https://github.com/EyeOdin/Pigment.O) to be analyzed
-* **Insert** : Insert Options
+* **Insert** : Insert options
     * **Document** (Clip) : Image as a new document
     * **Layer** (Clip) : Image as a new layer
     * **Reference** (Clip) : Image as a new reference
