@@ -12,7 +12,7 @@ After instalation the docker will present itself empty. Connect to an image sour
 
 * **Panel** : Display image Panel in various modes
 * **Progress** : Operation progress
-* **Index Slider** (P/G) : Horizontal slider for index selection
+* **Slider** (P/G) : Horizontal slider for index selection
 * **Mode** : Select mode to display ( [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview), [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) and [Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode-Reference) )
     * **Click** : Open menu to select
     * **Wheel** : Roll to Increment
@@ -38,9 +38,7 @@ Various options that affect Imagine Board.
 
 # Color Picker
 
-When using the **Color Picker** Imagine Board will send the color directly to [Pigment.O](https://github.com/EyeOdin/Pigment.O) for color managment. However if the plugin is not present on the system it sends the color information in RGB space only to Krita and will be marked as **Picker [RGB]**. The color picker adds the hex-code to the clipboard automatically.
-
-Hex codes are copyed to the clipboad as you select.
+When using the **Color Picker** Imagine Board will send the color directly into [Pigment.O](https://github.com/EyeOdin/Pigment.O) for color managment. However if the plugin is not present on the system it sends the color information in RGB space into Krita and will be marked as **Picker [RGB]**. The color picker adds the hex-code to the clipboard automatically.
 
 <br/>
 
