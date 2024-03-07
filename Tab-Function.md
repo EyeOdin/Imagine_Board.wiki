@@ -37,9 +37,9 @@ Function is a image batch processor with the goal of sorting images by using a s
 
 Select the settings for the function operation and then do one of the following:
 
-* Set a valid path to Source or Destination and press ">"
-* Context menu of an image and select "Function>>" with the given operation
-* Drag&Drop a set of Folders and or Files into the panels with "Drop Runs Operation" active
+* Set a valid path to Source or Destination and press Run ( ">" )
+* Context menu of an image and select "Function>>" with the given active operation
+* Drag&Drop a set of Folders and or Files into the panels with "Drop Runs Operation" checked
 
 # Naming Convention
 
