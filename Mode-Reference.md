@@ -43,7 +43,12 @@ Right click on the panel to access the following menu options.
 * **Full Screen** : Maximizes Imagine Board
 * **Label** : Label options
     * **Create** : Create a Text Pin
-    * **Edit** : Open the Text Pin Interface
+    * **Edit** : Open Pin Text Interface ( edits selected text pins )
+        * **Text** : Text to be displayed
+        * **Font Family** : Font family
+        * **Font Size** : Font size
+        * **Font Text Color** : Select color for the letters
+        * **Font Background Color** : Select color for the background
 * **Pin** : Pin options
     * **File Location** : Highlight file location in the operating system
     * **Copy Path** : Copy to the Clipboard the file location
