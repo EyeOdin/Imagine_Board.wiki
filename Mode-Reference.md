@@ -1,6 +1,6 @@
 # Mode Reference
 
-Reference creates boards from various sources. An independant mode that can act as a favorite list while linking to the illustration, files or internet.
+Reference creates boards from various sources. Thismode is independant and act as a favorite list while linking to illustrations ( KRA file ), image files or internet links.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_d003.png)
 
@@ -9,7 +9,7 @@ Reference creates boards from various sources. An independant mode that can act 
 * **LMB** : Active Pin select
     * **[PIN] LMB + Drag** : Pin Move ( snaps with CTRL / SHIFT / ALT )
     * **[NONE] LMB + Drag** : Box Select
-    * **[Picker]** : Pixel color
+    * **[PICKER] LMB** : Pick pixel color
 * **MMB** : Active Pin select
     * **MMB + Drag** : Camera Pan
     * **MMB + Wheel** : Camera Zoom
@@ -57,10 +57,10 @@ Right click on the panel to access the following menu options.
     * **Optimal Perimeter** : Sort by Perimeter
     * **Optimal Ratio** : Sort by Ratio
     * **Optimal Class** : Sort by Class
-* **Reset** : Reset transformation options
-    * **Rotation** : Reset Rotations of selected pins
-    * **Scale** : Reset Scale of selected pins
-* **Edit** : Edit options
+* **Reset** : Reset transformation options of selected pins
+    * **Rotation** : Reset Rotations
+    * **Scale** : Reset Scale
+* **Edit** : Edit options of selected pins
     * **View Grayscale** : Toggle image display in Grayscale
     * **Flip Horizontal** : Toggle image display fliped horizontally
     * **Flip Vertical** : Toggle image display fliped vertically
@@ -83,9 +83,9 @@ Reference mode options.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_i003.png)
 
-* **Stop** : Stop packing process while organizing
-* **Link** : Toggle auto-load KRA boards and options
-    * **Link** (Checked) : Auto-loads KRA boards into EO file
+* **Stop** : Stop packing process while organizing pins
+* **Link** : Toggle auto-load from KRA files and options
+    * **Link** (Checked) : Auto-loads KRA board into EO file
     * **File** : EO board file options ( recomendation of one file minimum )
         * **New** : Create a new EO board file
         * **Open** : Open a EO board file
