@@ -29,6 +29,7 @@ Function is a image batch processor with the goal of sorting images by using a s
     * **SEARCH_NULL** : Search for broken image files
     * **SEARCH_COPY** : Search for repeated images
     * **PYTHON_SCRIPT** (PY) : Run python script on a image file ( check [Tab Python](https://github.com/EyeOdin/imagine_board/wiki/Tab-Python) for info )
+* **Reset** : Press to reset the operation to neutral, while displaying the variables required to execute the given operation
 * **Number** : Number value used for an operation
 * **String** : Selected strings from the list are used for operation
 * **Progress** : Display of the operation progress
