@@ -38,6 +38,7 @@ Reference creates boards from various sources. Thismode is independant and act a
 
 Right click on the panel to access the following menu options.
 
+* **Refresh** : Refresh the display of all Pins
 * **Board Fit** : Fits all Pins to the available space
 * **Insert Pin** : Input image URL to insert Pin
 * **Full Screen** : Maximizes Imagine Board
