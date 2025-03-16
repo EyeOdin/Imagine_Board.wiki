@@ -9,6 +9,7 @@ Display mode options.
 * **List** : Image list for Preview and Grid ( Folder, Krita and Reference )
 * **Type** : Normal files or Krita backup files ( Normal and Backup~ )
 * **Sort** : File order in the list ( Local Aware, Name, Time, Size, Type, Unsorted, No Sort, Reversed and Ignore Case )
+* **Recursive** : Search image files recursively inside a folder
 * **Insert** : Toggle image insert size ( Canvas fit and Original size )
 * **Scale** : Toggle image scaling method ( Fast and Smooth )
 
@@ -16,6 +17,7 @@ Display mode options.
 
 * **Slide-Show Order** : Display order ( Linear and Random )
 * **Slide-Show Time** : Time spent displaying each image
+* **Original Size** : Display preview image without any transformations
 
 # Grid
 
