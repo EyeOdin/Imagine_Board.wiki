@@ -99,9 +99,11 @@ Animation and Compressed files will use the control interface for its contents
 
 Preview mode options.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_grid_icons.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_grid_icons_a.png)
 
-* **Folder** : Folder options
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_grid_icons_b.png)
+
+* **Folder** : Folder options or stop cycle
     * **LMB ( Click )** : Open file explorer dialog to select folder
     * **LMB ( Press )** : Open menu to change into a nearby folder
 * **Color Picker** : Toggle neutral clicking as color picker
