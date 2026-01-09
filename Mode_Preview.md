@@ -2,27 +2,32 @@
 
 Preview is the default display method. This mode aims to display images with the best possible resolution for the available space. Preview and Grid mode are connected.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_d001.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_file.png)
 
-# Interaction
+# Panel Interaction
 
 * **LMB** : Neutral click
-    * **LMB x1** : None
-    * **LMB x2** : Change to Grid mode
-    * **[PICKER] LMB** : Pick pixel color
-* **MMB** : Mix options
-    * **MMB + Drag** : Camera Pan
-    * **MMB + Wheel** : Pagination increment
+* **[PICKER] LMB** : Read pixel color values when Color picker is active
+* **LMB ( Drag )** : Click on the infomation box area, and drag up to open, or drag down to close
+* **LMB ( x2 )** : Change to Grid mode
 * **RMB** : Context menu
-* **SHIFT** : Camera options
-    * **SHIFT + LMB** : Camera Pan
-    * **SHIFT + RMB** : Camera Zoom
-* **CTRL** :
-    * **CTRL + Click** : Camera Reset
-    * **CTRL + Click + Drag** : Pagination increment ( horizontal and vertical )
-* **ALT + Click + Drag** : Drag&Drop image
-* **Browse Minus / Plus** : Pagination increment
-* **Drop Image In** : Defaults to display image
+* **Camera** : Camera options
+    * **CTRL + LMB** : Camera Reset
+    * **MMB ( Drag )** : Camera Pan
+    * **SHIFT + LMB ( Drag )** : Camera Pan
+    * **SHIFT + RMB ( Drag_Vertical )** : Camera Zoom
+    * **SHIFT + RMB ( Drag_Horizontal )** : Camera Rotate
+* **Pagination** : Pagination options
+    * **Wheel** : Pagination increment
+    * **CTRL + LMB ( Drag )** : Pagination increment
+* **Drag and Drop** : Drag and Drop options
+    * **ALT + LMB ( Drag )** : Drag and Drop image file out of the Panel into ( Krita, Keyenter, Reorder, Drive )
+    * **Drop Image In** : Open and display local files, or display internet images
+
+# Shortcut Interaction
+
+* **Browse Minus / Plus** : File pagination increment
+* **Frame Minus / Plus** : File frame pagination increment ( ANIM / COMP )
 
 <br/>
 
@@ -30,65 +35,54 @@ Preview is the default display method. This mode aims to display images with the
 
 Right click on the panel to access the following menu options.
 
-* **Function>>** : Run the active Function operation on the display image
-* **Pin Reference** : Send display image to Reference mode
-* **Random Index** : Select random display index
-* **Clip Image** : Toggle a highlight box to clip an image during an operation ( Drag&Drop, Color Insert, Insert Document, Insert Layer and Insert Reference )
-* **Full Screen** : Maximizes Imagine Board
+* **Pin Reference [CLIP]** : Send image to Reference mode
+* **Preview** : Preview options
+    * **Original Size** : Display image in the original resolution
+    * **Random Index** : Select a random image index
+    * **Slide Show** : Toggle Slide Show
+        * **[PLAY]** : Play the slideshow
+        * **[STOP]** : Stop the slideshow
+* **Overlay** : Overlay options
+    * **Clip** : Clip rectangle to crop images quickly ( resets with pagination )
+    * **Grid Lines** : Grid lines over the image
+    * **Color Background** : Background color under the image
+    * **Information** : Information tab over the image
 * **File** : File options
-    * **File Location** : Highlight file location in the operating system
-    * **Copy Path** : Copy to the Clipboard the file location
-    * **Information** : File image data
-        * **Directory** : File Directory
-        * **Name** : File name
-        * **Time** : File modification date
-        * **Size** : File Size
-        * **Dimensions** : File image dimensions
-* **Animation** : Animation file options
-    * **Export One Frame** : Export one frame
-    * **Export All Frames** : Exports all frames
-* **Compressed** : Compressed file options
-    * **Export One** : Export one file
+    * **Open Location** : Open the folder and highlights the url ( if possible )
+    * **Copy Path** : Copy to the clip board the url
+    * **Copy Image** : Copy to the clip board the image
+    * **Color Analyse [CLIP]** : Send the image to [pigment.o picker](https://github.com/EyeOdin/Pigment.O/wiki/P_Tab_Option) to be analysed
+* **Animation** : Animation options
+    * **Export One** : Export the active frame
+    * **Export All** : Export all frames
+* **Compressed** : Compressed options
+    * **Export One** : Export the active frame
+    * **Export All** : Export all frames
 * **Edit** : Edit options
-    * **View Grayscale** : Toggle image display in Grayscale
-    * **Flip Horizontal** : Toggle image display fliped horizontally
-    * **Flip Vertical** : Toggle image display fliped vertically
+    * **View Grayscale** : Toggle display Grayscale
+    * **Flip Horizontal** : Toggle display fliped horizontal
+    * **Flip Vertical** : Toggle display fliped vertical
     * **Reset** : Reset all edit options
-* **Color** : Color options
-    * **Picker** : Toggle color picker state ( LMB to pick color )
-    * **Analyze** (Clip) : Send image into [Pigment.O](https://github.com/EyeOdin/Pigment.O) to be analyzed
 * **Insert** : Insert options
-    * **Document** (Clip) : Image as a new document
-    * **Layer** (Clip) : Image as a new layer
-    * **Reference** (Clip) : Image as a new reference
+    * **Document [CLIP]** : Insert image as a new document
+    * **Layer [CLIP]** : Insert image as a new layer
+    * **Reference [CLIP]** : Insert image as a new reference
+* **Full Screen** : Maximizes Imagine Board to the screen
 
 <br/>
 
-# Animation Interface
+# Animation and Compressed Interface
 
-Animation files will trigger an animation interface.
+Animation and Compressed files will use the context interface for its contents
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_d001a.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_anim.png)
 
-* **Frame Count** : Displays the current frame and total frames
-* **Frame Back** : Increment one frame backwards
-* **Play / Pause** : Play and Pause animation cycle
-* **Frame Forward** : Increment one frame forwards
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_comp.png)
+
 * **Frame Slider** : Select frame with a slider
-
-<br/>
-
-# Compressed Interface
-
-Compressed files trigger an compressed interface. Displays images inside the compressed file.
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_d001c.png)
-
-* **Image Count** : Displays the current image name and path
-* **Image Back** : Increment one image backwards
-* **Play / Pause** : Disabled
-* **Image Forward** : Increment one image forwards
-* **Image Slider** : Select image with a slider
+* **Frame Back** : Increment one frame backwards
+* **Play / Pause** : Play and Pause animation cycles
+* **Frame Forward** : Increment one frame forwards
 
 <br/>
 
@@ -96,11 +90,12 @@ Compressed files trigger an compressed interface. Displays images inside the com
 
 Preview mode options.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_i001.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_grid_icons.png)
 
-* **Folder** : Folder display options
-    * **LMB** : Open file explorer dialog to select folder
-    * **RMB** : Open menu to change into a nearby folder
-* **Slide Show** : Play or pause the slideshow of the active list
+* **Folder** : Folder options
+    * **LMB ( Click )** : Open file explorer dialog to select folder
+    * **LMB ( Press )** : Open menu to change into a nearby folder
+* **Color Picker** : Toggle neutral clicking as color picker
+* **Context Menu** : Toggle preview context controls
 
 <br/>
