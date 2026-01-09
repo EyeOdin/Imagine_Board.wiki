@@ -67,6 +67,21 @@ Right click on the panel context menu options.
 
 <br/>
 
+# Control Interface
+
+Bookmarks will use the control interface
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_grid_bookmark.png)
+
+* **Bookmark List** : Select the bookmark from the list
+* **Bookmark Button** : Bookmark options
+    * **LMB ( Click )** : Go to the current bookmark in the list
+    * **LMB ( Press )** : Bookmark menu
+        * **Save** : Save folder as a bookmark
+        * **Delete** : Delete bookmark from the list
+
+<br/>
+
 # Mode Icons
 
 Grid mode options.
@@ -77,6 +92,6 @@ Grid mode options.
     * **LMB ( Click )** : Open file explorer dialog to select folder
     * **LMB ( Press )** : Open menu to change into a nearby folder
 * **Color Picker** : Toggle neutral clicking as color picker
-* **Context Menu** : Toggle preview context controls
+* **Context Menu** : Toggle grid control interface
 
 <br/>
