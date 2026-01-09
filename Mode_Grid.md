@@ -2,52 +2,81 @@
 
 Grid displays images in a dynamic fashion in order to use the available space efficiently. Preview and Grid mode are connected.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_d002.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_grid_file.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_grid_dir.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_grid_comp.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_grid_drop.png)
 
 # Interaction
 
-* **LMB** : Neutral click
-    * **LMB x1** : Select image index
-    * **LMB x2** : Change to Preview mode
-    * **[PICKER] LMB** : Pick pixel color
-* **MMB + Wheel** : Pagination increment
+* **LMB** : Select Index
+* **[PICKER] LMB** : Read pixel color values when Color picker is active
+* **LMB x2** : Change to Preview mode
 * **RMB** : Context menu
-* **CTRL + Click + Drag** : Pagination increment by thumbnail size ( vertical )
-* **ALT + Click + Drag** : Drag&Drop image
-* **Browse Minus / Plus** : Pagination increment ( changes line )
-* **Drop Image In** : Defaults to display image
+* **Selection** : Selection options
+    * **SHIFT + LMB** : Select image
+    * **SHIFT + RMB** : Deselect image
+    * **SHIFT + LMB x2** : Select all images
+    * **SHIFT + RMB x2** : Deselect all images
+* **Pagination** : Pagination options
+    * **Wheel** : Grid line increment
+    * **CTRL + LMB ( Drag Cell )** : Grid line increment
+* **Drag and Drop** : Drag and Drop options
+    * **ALT + LMB ( Drag )** : Drag and Drop image file out of the Panel into ( Krita, Keyenter, Reorder, Drive )
+    * **Drop Image In** : Open and display local files, or display internet images with Preview mode
+* **Directory** : Directory options
+    * **( DIR ) CTRL + LMB x2** : Open folder
+    * **( DIR ) SHIFT + CTRL + ALT + LMB x2** : Open parent folder
+
+<br/>
+
+# Shortcut Interaction
+
+* **Browse Minus / Plus** : Grid line pagination increment
 
 <br/>
 
 # Context Menu
 
-Right click on the panel to access the following menu options.
+Right click on the panel context menu options.
 
-* **Function>>** : Run the active Function operation on the display image
-* **Pin Reference** : Send display image to Reference mode
-* **Full Screen** : Maximizes Imagine Board
+* **Pin Reference [CLIP]** : Send image to Reference mode
+* **Grid** : Grid options
+    * **Display Fit** : Display image in the original resolution
+    * **Precache List** : Select a random image index
+* **Search** : Search options
+    * **[NULL]** : Search folder for null images
+    * **[ORIGINAL] [COPY]** : Search folder for copy images and the originals
+    * **Clear [TAGS]** : Clear all images from their tags
+* **Modify** : Modify options ( warnning : files will be modified )
+    * **Fix (to sRGB)** : Fix images in the folder to display faster
+    * **Pre-Multiply** : Premultiply images in the folder
 * **File** : File options
-    * **File Location** : Highlight file location in the operating system
-    * **Copy Path** : Copy to the Clipboard the file location
-* **Color** : Color options
-    * **Picker** : Toggle color picker state ( LMB to pick color )
-    * **Analyze** : Send image into [Pigment.O](https://github.com/EyeOdin/Pigment.O) to be analyzed
-* **Insert** : Insert Options
-    * **Document** : Image as a new document
-    * **Layer** : Image as a new layer
-    * **Reference** : Image as a new reference
+    * **Open Location** : Open the folder and highlights the url ( if possible )
+    * **Copy Path** : Copy to the clip board the url
+    * **Copy Image** : Copy to the clip board the image
+    * **Color Analyse** : Send the image to [pigment.o picker](https://github.com/EyeOdin/Pigment.O/wiki/P_Tab_Option) to be analysed
+* **Insert** : Insert options
+    * **Document** : Insert image as a new document
+    * **Layer** : Insert image as a new layer
+    * **Reference** : Insert image as a new reference
+* **Full Screen** : Maximizes Imagine Board to the screen
 
 <br/>
 
 # Mode Icons
 
-Grid mode options.
+Preview mode options.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_i001.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_grid_icons.png)
 
-* **Folder** : Folder display options
-    * **LMB** : Open file explorer dialog to select folder
-    * **RMB** : Open menu to change into a nearby folder
-* **Slide Show** : Play or pause the slideshow of the active list
+* **Folder** : Folder options
+    * **LMB ( Click )** : Open file explorer dialog to select folder
+    * **LMB ( Press )** : Open menu to change into a nearby folder
+* **Color Picker** : Toggle neutral clicking as color picker
+* **Context Menu** : Toggle preview context controls
 
 <br/>
