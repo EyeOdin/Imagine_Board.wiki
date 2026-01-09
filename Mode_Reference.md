@@ -13,13 +13,14 @@ Reference creates from boards from various sources unlike Preview and Grid that 
 * **Pin** : Pin options
     * **[PIN] LMB** : Activate pin 
     * **[PIN] LMB ( Drag )** : Move pin
-        * **[PIN] LMB ( Drag ) > SHIFT/CTRL/ALT** : Move pin with snapping
-    * **[PIN] LMB x2** : Pin full preview
-    * **[PIN] CTRL + SHIFT + ALT + LMB** : Pin full preview
+        * **[PIN] LMB ( Drag ) > SHIFT/CTRL/ALT/SHIFT+CTRL** : Move pin with snapping
+    * **[PIN] SHIFT + CTRL + LMB ( Drag )** : Move pin with snapping
+    * **[PIN] LMB x2** : Pin full preview toggle
+    * **[PIN] CTRL + SHIFT + ALT + LMB** : Pin full preview toggle
     * **[PIN] CTRL + LMB** : Pin Select/Deselect
 * **Pin Transform** : Transform options ( Image and Text Pins behave different )
-    * **[PIN][NODE] CTRL + SHIFT + LMB ( Drag )** : Pin Scale ( snaps with cursor over node )
-    * **[PIN][CENTER] CTRL + SHIFT + LMB ( Drag )** : Pin Rotate ( snaps integer angles always )
+    * **[PIN][NODE] CTRL + SHIFT + LMB ( Drag Perpendicular )** : Pin Scale ( snaps with cursor over node )
+    * **[PIN][CENTER] CTRL + SHIFT + LMB ( Drag Horizontal )** : Pin Rotate ( snaps to 5 angles always )
 * **Camera** : Camera options
     * **MMB ( Drag )** : Camera Pan
     * **Wheel** : Camera Zoom
