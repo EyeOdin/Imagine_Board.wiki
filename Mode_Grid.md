@@ -43,13 +43,13 @@ Grid displays images in a dynamic fashion in order to use the available space ef
 
 Right click on the panel context menu options.
 
-* **Pin Reference [CLIP]** : Send image to Reference mode
+* **Pin Reference** : Send image to Reference mode
 * **Grid** : Grid options
-    * **Display Fit** : Display image in the original resolution
-    * **Precache List** : Select a random image index
-* **Search** : Search options
+    * **Display Fit** : Display thumbnail fully
+    * **Precache List** : Precache thumbnails to the allowed amount
+* **Search** : Search options ( searchable )
     * **[NULL]** : Search folder for null images
-    * **[ORIGINAL] [COPY]** : Search folder for copy images and the originals
+    * **[ORIGINAL] [COPY]** : Search folder for images that are duplicated
     * **Clear [TAGS]** : Clear all images from their tags
 * **Modify** : Modify options ( warnning : files will be modified )
     * **Fix (to sRGB)** : Fix images in the folder to display faster
@@ -69,7 +69,7 @@ Right click on the panel context menu options.
 
 # Mode Icons
 
-Preview mode options.
+Grid mode options.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_grid_icons.png)
 
