@@ -80,9 +80,9 @@ Right click on the panel context menu options.
 
 <br/>
 
-# Animation and Compressed Interface
+# Control Interface
 
-Animation and Compressed files will use the context interface for its contents
+Animation and Compressed files will use the control interface for its contents
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_anim.png)
 
@@ -105,6 +105,6 @@ Preview mode options.
     * **LMB ( Click )** : Open file explorer dialog to select folder
     * **LMB ( Press )** : Open menu to change into a nearby folder
 * **Color Picker** : Toggle neutral clicking as color picker
-* **Context Menu** : Toggle preview context controls
+* **Context Menu** : Toggle preview control interface
 
 <br/>
