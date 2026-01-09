@@ -118,7 +118,7 @@ Reference mode options.
             * **Read** : Read the board inside the KRA file
             * **Write** : Write the board in to the KRA file
             * **Archive** : Archive the board into the KRA file ( bigger KRA file size )
-            * **Unarchive** : Dearchive the board inside the KRA file ( smaller KRA file size )
+            * **Unarchive** : Unarchive the board inside the KRA file ( smaller KRA file size )
 * **Color Picker** : Toggle neutral clicking as color picker
 * **Context Menu** : Toggle reference control interface
 
