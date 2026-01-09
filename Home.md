@@ -4,63 +4,111 @@ Imagine Board displays and organizes images to inspire the imagination.
 
 <br/>
 
-# Interface
+# Interface Installed
 
-After instalation the docker will present itself empty. Connect to an image source to display.
+After instalation the docker will present itself empty. Connect to image sources to display.
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_a.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_grid_a.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_reference_a.png)
+
+# Interface
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_interface.png)
 
-* **Panel** : Display image Panel in various modes
+* **Panel** : Graphical interface and Display
+* **Context** : Display context options
 * **Progress** : Operation progress
-* **Slider** (P/G) : Horizontal slider for index selection
-* **Mode** : Select mode to display ( [Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode-Preview), [Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode-Grid) and [Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode-Reference) )
-    * **Click** : Open menu to select
-    * **Wheel** : Roll to Increment
+* **Slider** : Horizontal slider for index selection
+* **Mode** : Select mode to display ( Click, Wheel )
+    * **[Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode_Preview)** : Displays an image with the best resolution possible
+    * **[Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode_Grid)** : Arrages images in a folder on a grid fashion
+    * **[Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode_Reference)** : Collection of images in a mood board from various sources
 * **Icons** : Mode specific functions
-* **Search** (P/G) : Filter results using positive and negative keywords ( after "not" keywords are negative )
+* **Search** : Filter results using keywords ( after the word "not" keywords are negative for the search )
 * **Number** : Numerical values
     * **Preview / Grid** : Index and Amount
-    * **Reference** : Zoom and Amount
+    * **Reference** : Selected and Amount
 * **Settings** : Opens the settings dialog
 
 <br/>
 
 # Settings Tabs
 
-Various options that affect Imagine Board.
+Various options that affect Imagine Board and others.
 
-* **[Tab Display](https://github.com/EyeOdin/imagine_board/wiki/Tab-Display)** : Display options for each mode
-* **[Tab Function](https://github.com/EyeOdin/imagine_board/wiki/Tab-Function)** : Function operation and options
-* **[Tab Python](https://github.com/EyeOdin/imagine_board/wiki/Tab-Python)** : Select and edit python script operation
-* **[Tab System](https://github.com/EyeOdin/imagine_board/wiki/Tab-System)** : System options
+* **[Tab Display](https://github.com/EyeOdin/imagine_board/wiki/Tab_Display)** : Display options for each mode
+* **[Tab Keyenter](https://github.com/EyeOdin/imagine_board/wiki/Tab_Keyenter)** : Keyenter operation
+* **[Tab Reorder](https://github.com/EyeOdin/imagine_board/wiki/Tab_Reorder)** : Reorder operation
+* **[Tab Drive](https://github.com/EyeOdin/imagine_board/wiki/Tab_Drive)** : View and Interact with the Drive
+* **[Tab System](https://github.com/EyeOdin/imagine_board/wiki/Tab_System)** : System options
+* **[Manual](https://github.com/EyeOdin/imagine_board/wiki)** : Link to the manual
+* **[License](https://github.com/EyeOdin/imagine_board/blob/main/LICENSE)** : Link to the license
 
 <br/>
 
 # Color Picker
 
-When using the **Color Picker** Imagine Board will send the color directly into [Pigment.O](https://github.com/EyeOdin/Pigment.O) for color managment. However if the plugin is not present on the system it sends the color information in RGB space into Krita and will be marked as **Picker [RGB]**. The color picker adds the hex-code to the clipboard automatically.
+When using the **Color Picker** Imagine Board will send the color directly into [Pigment.O](https://github.com/EyeOdin/Pigment.O) for color managment and will be marked as **Picker [P]**.
+However if the plugin is not present on the system it sends the color information in RGB color space only into Krita and will be marked as **Picker [RGB]**.
+The color picker adds the hex6 code to the clipboard automatically.
 
 <br/>
 
 # Supported File Formats
 
+Native
 * kra
 * krz
 * ora
+
+Gimp
+* xcf
+
+PS
+* psd
+* psb
+* psdt
+
+Static
 * bmp
-* gif ( preview )
-* jpg
+* bw
+* cur
+* hdr
+* icns
+* ico
 * jpeg
-* png
+* jpg
+* jfif
 * pbm
+* pcx
+* pdd
 * pgm
+* pic
+* png
 * ppm
+* ras
+* rgb
+* rgba
+* sgi
+* tga
+* tif
+* tiff
+* wbmp
 * xbm
 * xpm
-* tiff
-* jfif
-* psd
-* webp ( preview )
+
+Vector
 * svg
 * svgz
-* zip ( preview )
+
+Animation
+* ani
+* gif
+* webp
+
+Compressed
+* zip
+* zip2 ( fail safe )
