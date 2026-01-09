@@ -15,8 +15,8 @@ Preview is the default display method. This mode aims to display images with the
     * **CTRL + LMB** : Camera Reset
     * **MMB ( Drag )** : Camera Pan
     * **SHIFT + LMB ( Drag )** : Camera Pan
-    * **SHIFT + RMB ( Drag_Vertical )** : Camera Zoom
-    * **SHIFT + RMB ( Drag_Horizontal )** : Camera Rotate
+    * **SHIFT + RMB ( Drag Vertical )** : Camera Zoom
+    * **SHIFT + RMB ( Drag Horizontal )** : Camera Rotate
 * **Pagination** : Pagination options
     * **Wheel** : Pagination increment
     * **CTRL + LMB ( Drag )** : Pagination increment
