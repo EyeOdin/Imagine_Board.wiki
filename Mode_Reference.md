@@ -50,7 +50,7 @@ Right click on the panel context menu options.
     * **Fit** : Fits all pins to the available space
     * **Refresh** : Refresh the display of all Pins
 * **Pin** : Pin options
-    * **Pack[NUM]** : pass
+    * **Pack[NUM]** : Pack selected pins
         * **Linear Grid** : Grid of images ( faster )
         * **Linear Row** : Row of images
         * **Linear Column** : Column of images
