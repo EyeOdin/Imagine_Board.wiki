@@ -16,14 +16,15 @@ Grid displays images in a dynamic fashion in order to use the available space ef
 * **[PICKER] LMB** : Read pixel color values when Color picker is active
 * **LMB x2** : Change to Preview mode
 * **RMB** : Context menu
-* **Selection** : Selection options
-    * **SHIFT + LMB** : Select image
-    * **SHIFT + RMB** : Deselect image
-    * **SHIFT + LMB x2** : Select all images
-    * **SHIFT + RMB x2** : Deselect all images
-* **Pagination** : Pagination options
+* **Camera** : Camera options
     * **Wheel** : Grid line increment
-    * **CTRL + LMB ( Drag Cell )** : Grid line increment
+    * **MMB + ( Drag Cell )** : Grid line increment
+    * **SHIFT + LMB ( Drag Cell )** : Grid line increment
+* **Selection** : Selection options
+    * **CTRL + LMB** : Select image
+    * **CTRL + RMB** : Deselect image
+    * **CTRL + LMB x2** : Select all images
+    * **CTRL + RMB x2** : Deselect all images
 * **Drag and Drop** : Drag and Drop options
     * **ALT + LMB ( Drag )** : Drag and Drop image file out of the Panel into ( Krita, Keyenter, Reorder, Drive )
     * **Drop Image In** : Open and display local files, or display internet images with Preview mode
