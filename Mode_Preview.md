@@ -13,7 +13,7 @@ Preview is the default display method. This mode aims to display images with the
 * **LMB** : Neutral click
 * **[PICKER] LMB** : Read pixel color values when Color picker is active
 * **LMB ( Drag )** : Click on the infomation box area, and drag up to open, or drag down to close
-* **LMB ( x2 )** : Change to Grid mode
+* **LMB x2** : Change to Grid mode
 * **RMB** : Context menu
 * **Camera** : Camera options
     * **CTRL + LMB** : Camera Reset
@@ -22,11 +22,16 @@ Preview is the default display method. This mode aims to display images with the
     * **SHIFT + RMB ( Drag Vertical )** : Camera Zoom
     * **SHIFT + RMB ( Drag Horizontal )** : Camera Rotate
 * **Pagination** : Pagination options
-    * **Wheel** : Pagination increment
-    * **CTRL + LMB ( Drag )** : Pagination increment
+    * **Wheel** : File index increment
+    * **CTRL + LMB ( Drag )** : File index increment
 * **Drag and Drop** : Drag and Drop options
     * **ALT + LMB ( Drag )** : Drag and Drop image file out of the Panel into ( Krita, Keyenter, Reorder, Drive )
     * **Drop Image In** : Open and display local files, or display internet images
+* **Directory** : Directory options
+    * **( DIR ) CTRL + LMB x2** : Open folder
+    * **( DIR ) SHIFT + CTRL + ALT + LMB x2** : Open parent folder
+
+<br/>
 
 # Shortcut Interaction
 
@@ -37,7 +42,7 @@ Preview is the default display method. This mode aims to display images with the
 
 # Context Menu
 
-Right click on the panel to access the following menu options.
+Right click on the panel context menu options.
 
 * **Pin Reference [CLIP]** : Send image to Reference mode
 * **Preview** : Preview options
