@@ -4,6 +4,10 @@ Preview is the default display method. This mode aims to display images with the
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_file.png)
 
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_dir.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_drop.png)
+
 # Panel Interaction
 
 * **LMB** : Neutral click
