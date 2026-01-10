@@ -54,7 +54,7 @@ Right click on the panel context menu options.
 * **Overlay** : Overlay options
     * **Clip** : Clip rectangle to crop images quickly ( resets with pagination )
     * **Grid Lines** : Grid lines over the image
-    * **Color Background** : Background color under the image
+    * **Alpha Color[#HEX6]** : Background color overlay for the alpha channel
     * **Information** : Information tab over the image
 * **File** : File options
     * **Open Location** : Open the folder and highlights the url ( if possible )
