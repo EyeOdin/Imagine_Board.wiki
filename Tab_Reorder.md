@@ -13,11 +13,20 @@ Reorder script.
 * **String** : String for the naming convention
 * **Number** : Number for the naming convention
 * **Run** : Run the Reorder script
+
+# Directory
+
 * **Source Directory** : Display of the url for the source ( only for File_Rename )
 * **Source Find** : Open dialog to find the source directory url
 * **Download to Directory** : Display of the url for the download ( only for Web_Download )
 * **Download Find** : Open dialog to find the download directory url
+
+# Files
+
 * **List Images** : List of image files
+
+# Sort
+
 * **Sort by Name** : Sort list by name
 * **Sort by Time** : Sort list by date of creation
 * **Sort Reverse** : Reverse the current list order
