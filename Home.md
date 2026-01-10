@@ -40,8 +40,8 @@ After instalation the docker will present itself empty. Connect to image sources
 Various options that affect Imagine Board and others.
 
 * **[Tab Display](https://github.com/EyeOdin/imagine_board/wiki/Tab_Display)** : Display options for each mode
-* **[Tab Keyenter](https://github.com/EyeOdin/imagine_board/wiki/Tab_Keyenter)** : Keyenter operation
-* **[Tab Reorder](https://github.com/EyeOdin/imagine_board/wiki/Tab_Reorder)** : Reorder operation
+* **[Tab Keyenter](https://github.com/EyeOdin/imagine_board/wiki/Tab_Keyenter)** : Keyenter script
+* **[Tab Reorder](https://github.com/EyeOdin/imagine_board/wiki/Tab_Reorder)** : Reorder script
 * **[Tab Drive](https://github.com/EyeOdin/imagine_board/wiki/Tab_Drive)** : View and Interact with the Drive
 * **[Tab System](https://github.com/EyeOdin/imagine_board/wiki/Tab_System)** : System options
 * **[Manual](https://github.com/EyeOdin/imagine_board/wiki)** : Link to the manual
