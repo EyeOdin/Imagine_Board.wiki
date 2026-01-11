@@ -101,7 +101,11 @@ Labels will use the control interface for its contents ( select label to apply c
 
 Reference mode options.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_reference_icons.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_reference_icons_a.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_reference_icons_b.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_reference_icons_c.png)
 
 * **Link** : Link options
     * **LMB ( Click )** : Stop operation ( Packing )
