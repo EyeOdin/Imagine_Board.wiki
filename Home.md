@@ -63,6 +63,7 @@ Native
 * kra
 * krz
 * ora
+* bundle
 
 Gimp
 * xcf
