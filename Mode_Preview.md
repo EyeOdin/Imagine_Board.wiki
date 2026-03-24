@@ -18,7 +18,7 @@ Preview is the default display method. This mode aims to display images with the
 # Panel Interaction
 
 * **LMB** : Neutral click
-* **[PICKER] LMB** : Read pixel color values when Color Picker is active
+* **[PICKER] LMB** : Read pixel color when Color Picker is active
 * **LMB ( Swipe Up or Swipe Down )** : Click on the infomation box area, and swipe up or down to open and close.
 * **LMB x2** : Change to Grid mode
 * **Camera** : Camera options
@@ -79,8 +79,6 @@ Preview is the default display method. This mode aims to display images with the
 
 # Control Interface
 
-Animation and Compressed files will use the control interface for its contents
-
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_animation.png)
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_compressed.png)
 
@@ -95,8 +93,6 @@ Animation and Compressed files will use the control interface for its contents
 
 # Mode Icons
 
-Preview mode options.
-
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_grid_icons_a.png)
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_grid_icons_b.png)
 
@@ -106,7 +102,9 @@ Preview mode options.
 * **Color Picker** : Toggle color picker
 * **Context Menu** : Toggle preview control interface
 
+<br/>
+<br/>
+
 # Settings
 
 Check [Tab Display](https://github.com/EyeOdin/imagine_board/wiki/Tab_Display) in the Settings.
-
