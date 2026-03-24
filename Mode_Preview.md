@@ -54,7 +54,7 @@ Preview is the default display method. This mode aims to display images with the
         * **Export All** : Export all frames
     * **Color** : Color options
         * **Color Analyse [CLIP]** : Send the image to [Pigment.O Picker](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Extra) to be analysed
-        * **LUT to Image** : Send the image to [Pigment.O Sampler](https://github.com/EyeOdin/Pigment.O/wiki/Sampler_LUT) to be analysed
+        * **LUT to Image** : Send the image to [Pigment.O Sampler](https://github.com/EyeOdin/Pigment.O/wiki/Sampler_LUT) to color transform with a LUT
     * **Edit** : Edit options
         * **View Grayscale** : Toggle display Grayscale
         * **Flip Horizontal** : Toggle display fliped horizontal
@@ -64,7 +64,7 @@ Preview is the default display method. This mode aims to display images with the
         * **Document [CLIP]** : Insert image as a new document
         * **Layer [CLIP]** : Insert image as a new layer
         * **Reference [CLIP]** : Insert image as a new reference
-    * **Full Screen** : Toggle Imagine Board full-screen ( maximized )
+    * **Full Screen** : Toggle full-screen ( maximized )
 
 <br/>
 <br/>
