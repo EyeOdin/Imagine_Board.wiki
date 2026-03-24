@@ -2,9 +2,13 @@
 
 Preview is the default display method. This mode aims to display images with the best possible resolution for the available space. Preview and Grid mode are connected.
 
+# Display
+
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_image.png)
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_directory.png)
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_drop.png)
+
+# Overlays
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_overlay_info.png)
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_overlay_clip.png)
@@ -14,12 +18,11 @@ Preview is the default display method. This mode aims to display images with the
 # Panel Interaction
 
 * **LMB** : Neutral click
-* **[PICKER] LMB** : Read pixel color values when Color picker is active
-* **LMB ( Drag )** : Click on the infomation box area, and drag up to open, or drag down to close
+* **[PICKER] LMB** : Read pixel color values when Color Picker is active
+* **LMB ( Swipe Up or Swipe Down )** : Click on the infomation box area, and swipe up or down to open and close.
 * **LMB x2** : Change to Grid mode
-* **RMB** : Context menu
 * **Camera** : Camera options
-    * **CTRL + LMB** : Camera Reset
+    * **CTRL + LMB ( Click )** : Camera Reset
     * **MMB ( Drag )** : Camera Pan
     * **SHIFT + LMB ( Drag )** : Camera Pan
     * **SHIFT + RMB ( Drag Vertical )** : Camera Zoom
@@ -28,12 +31,42 @@ Preview is the default display method. This mode aims to display images with the
     * **Wheel** : File index increment
     * **CTRL + LMB ( Drag )** : File index increment
 * **Drag and Drop** : Drag and Drop options
-    * **ALT + LMB ( Drag )** : Drag and Drop image file out of the Panel into ( Krita, Keyenter, Reorder, Drive )
-    * **Drop Image In** : Open and display local files, or display internet images
+    * **ALT + LMB ( Drag )** : Drag and Drop a image out of the Panel into ( Krita, Keyenter, Reorder, Drive )
+    * **Drop Image In** : Open and display image files ( Local, Web )
 * **Directory** : Directory options
-    * **( DIR ) CTRL + LMB x2** : Open folder
-    * **( DIR ) SHIFT + CTRL + ALT + LMB x2** : Open parent folder
+    * **Shift + LMB x2** : Open child folder
+    * **Shift + RMB x2** : Open parent folder
+* **RMB** : Context menu
+    * **Pin Reference [CLIP]** : Send image to Reference mode
+    * **Clip Image** : Toggle Clip rectangle mode to crop images quickly ( resets with pagination )
+    * **Preview** : Preview options
+        * **Original Size** : Toggle display in the original resolution
+        * **Random Index** : Selects a random index
+    * **File** : File options
+        * **Open Location** : Open the folder and highlights the url ( if possible )
+        * **Copy Path** : Copy to the clipboard the url
+        * **Copy Image** : Copy to the clipboard the image
+    * **Animation** : Animation options
+        * **Export One** : Export the active frame
+        * **Export All** : Export all frames
+    * **Compressed** : Compressed options
+        * **Export One** : Export the active frame
+        * **Export All** : Export all frames
+    * **Color** : Color options
+        * **Color Analyse [CLIP]** : Send the image to [Pigment.O Picker](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Extra) to be analysed
+        * **LUT to Image** : Send the image to [Pigment.O Sampler](https://github.com/EyeOdin/Pigment.O/wiki/Sampler_LUT) to be analysed
+    * **Edit** : Edit options
+        * **View Grayscale** : Toggle display Grayscale
+        * **Flip Horizontal** : Toggle display fliped horizontal
+        * **Flip Vertical** : Toggle display fliped vertical
+        * **Edit Reset** : Reset all edit options
+    * **Insert** : Insert options
+        * **Document [CLIP]** : Insert image as a new document
+        * **Layer [CLIP]** : Insert image as a new layer
+        * **Reference [CLIP]** : Insert image as a new reference
+    * **Full Screen** : Toggle Imagine Board full-screen ( maximized )
 
+<br/>
 <br/>
 
 # Shortcut Interaction
@@ -44,58 +77,18 @@ Preview is the default display method. This mode aims to display images with the
 <br/>
 <br/>
 
-# Context Menu
-
-Right click on the panel context menu options.
-
-* **Pin Reference [CLIP]** : Send image to Reference mode
-* **Preview** : Preview options
-    * **Original Size** : Display image in the original resolution
-    * **Random Index** : Select a random image index
-    * **Slide Show** : Toggle Slide Show
-        * **[PLAY]** : Play the slideshow
-        * **[STOP]** : Stop the slideshow
-* **Overlay** : Overlay options
-    * **Clip** : Clip rectangle to crop images quickly ( resets with pagination )
-    * **Grid Lines** : Grid lines over the image
-    * **Alpha Color[#HEX6]** : Background color overlay for the alpha channel
-    * **Information** : Information tab over the image
-* **File** : File options
-    * **Open Location** : Open the folder and highlights the url ( if possible )
-    * **Copy Path** : Copy to the clip board the url
-    * **Copy Image** : Copy to the clip board the image
-    * **Color Analyse [CLIP]** : Send the image to [pigment.o picker](https://github.com/EyeOdin/Pigment.O/wiki/P_Tab_Option) to be analysed
-* **Animation** : Animation options
-    * **Export One** : Export the active frame
-    * **Export All** : Export all frames
-* **Compressed** : Compressed options
-    * **Export One** : Export the active frame
-    * **Export All** : Export all frames
-* **Edit** : Edit options
-    * **View Grayscale** : Toggle display Grayscale
-    * **Flip Horizontal** : Toggle display fliped horizontal
-    * **Flip Vertical** : Toggle display fliped vertical
-    * **Reset** : Reset all edit options
-* **Insert** : Insert options
-    * **Document [CLIP]** : Insert image as a new document
-    * **Layer [CLIP]** : Insert image as a new layer
-    * **Reference [CLIP]** : Insert image as a new reference
-* **Full Screen** : Maximizes Imagine Board to the screen
-
-<br/>
-<br/>
-
 # Control Interface
 
 Animation and Compressed files will use the control interface for its contents
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_anim.png)
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_comp.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_animation.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_compressed.png)
 
-* **Frame Slider** : Select frame with a slider
-* **Frame Back** : Increment one frame backwards
-* **Play / Pause** : Play and Pause animation cycles
-* **Frame Forward** : Increment one frame forwards
+* **Frame Slider** : Select frame with a slider ( Animation )
+* **Frame Back** : Increment one frame backwards ( Animation, Compressed )
+* **Play / Pause** : Play and Pause animation cycles ( Animation )
+* **Frame Forward** : Increment one frame forwards ( Animation, Compressed )
+* **Slideshow** : Toggle file slideshow
 
 <br/>
 <br/>
@@ -110,5 +103,5 @@ Preview mode options.
 * **Folder** : Folder options or stop cycle
     * **LMB ( Click )** : Open file explorer dialog to select folder
     * **LMB ( Press )** : Open menu to change into a nearby folder
-* **Color Picker** : Toggle neutral clicking as color picker
+* **Color Picker** : Toggle color picker
 * **Context Menu** : Toggle preview control interface
