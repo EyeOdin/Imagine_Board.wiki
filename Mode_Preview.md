@@ -2,11 +2,14 @@
 
 Preview is the default display method. This mode aims to display images with the best possible resolution for the available space. Preview and Grid mode are connected.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_file.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_dir.png)
-
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_image.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_directory.png)
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_drop.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_overlay_info.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_overlay_clip.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_overlay_grid.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_overlay_underlayer.png)
 
 # Panel Interaction
 
@@ -38,6 +41,7 @@ Preview is the default display method. This mode aims to display images with the
 * **Browse Minus / Plus** : File pagination increment
 * **Frame Minus / Plus** : File frame pagination increment ( ANIM / COMP )
 
+<br/>
 <br/>
 
 # Context Menu
@@ -79,13 +83,13 @@ Right click on the panel context menu options.
 * **Full Screen** : Maximizes Imagine Board to the screen
 
 <br/>
+<br/>
 
 # Control Interface
 
 Animation and Compressed files will use the control interface for its contents
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_anim.png)
-
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_comp.png)
 
 * **Frame Slider** : Select frame with a slider
@@ -94,13 +98,13 @@ Animation and Compressed files will use the control interface for its contents
 * **Frame Forward** : Increment one frame forwards
 
 <br/>
+<br/>
 
 # Mode Icons
 
 Preview mode options.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_grid_icons_a.png)
-
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_grid_icons_b.png)
 
 * **Folder** : Folder options or stop cycle
@@ -108,5 +112,3 @@ Preview mode options.
     * **LMB ( Press )** : Open menu to change into a nearby folder
 * **Color Picker** : Toggle neutral clicking as color picker
 * **Context Menu** : Toggle preview control interface
-
-<br/>
