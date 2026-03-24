@@ -79,7 +79,7 @@ Preview is the default display method. This mode aims to display images with the
 
 # Control Interface
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_animation.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_animation.webp)
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_compressed.png)
 
 * **Frame Slider** : Select frame with a slider ( Animation )
