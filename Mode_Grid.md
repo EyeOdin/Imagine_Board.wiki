@@ -46,14 +46,13 @@ This mode displays multiple images in the most efficient way possible for the av
         * **Copy Path** : Copy to the clipboard the url
         * **Copy Image** : Copy to the clipboard the image
     * **Color** : Color options
-        * **Color Analyse [CLIP]** : Send the image to [Pigment.O Picker](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Extra) to be analysed
-        * **LUT to Image** : Send the image to [Pigment.O Sampler](https://github.com/EyeOdin/Pigment.O/wiki/Sampler_LUT) to be analysed
+        * **Color Analyse** : Send the image to [Pigment.O Picker](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Extra) to be analysed
+        * **LUT to Image** : Send the image to [Pigment.O Sampler](https://github.com/EyeOdin/Pigment.O/wiki/Sampler_LUT) to color transform with a LUT
     * **Insert** : Insert options
-        * **Document [CLIP]** : Insert image as a new document
-        * **Layer [CLIP]** : Insert image as a new layer
-        * **Reference [CLIP]** : Insert image as a new reference
-    * **Full Screen** : Toggle Imagine Board full-screen ( maximized )
-
+        * **Document** : Insert image as a new document
+        * **Layer** : Insert image as a new layer
+        * **Reference** : Insert image as a new reference
+    * **Full Screen** : Toggle full-screen ( maximized )
 
 <br/>
 <br/>
@@ -88,7 +87,7 @@ This mode displays multiple images in the most efficient way possible for the av
     * **LMB ( Click )** : Open file explorer dialog to select folder
     * **LMB ( Press )** : Open menu to change into a nearby folder
 * **Color Picker** : Toggle color picker
-* **Context Menu** : Toggle preview control interface
+* **Context Menu** : Toggle grid control interface
 
 <br/>
 <br/>
