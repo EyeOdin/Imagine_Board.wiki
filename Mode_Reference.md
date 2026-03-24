@@ -5,7 +5,6 @@ Reference creates from boards from various sources unlike Preview and Grid that 
 # Display
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_reference_pin.png)
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_reference_label.png)
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_reference_drop.png)
 
 # Interaction
