@@ -22,25 +22,6 @@ After instalation the docker will present itself empty. Connect Imagine Board to
 
 * **Panel Display** : Graphical interface
 * **Context** : Context options
-    * **Preview Context** : Preview context options
-        * **Slider** : Cycle through multiple images inside a single file ( Animation, Compressed )
-        * **Frame Back** : When paused increment one frame back
-        * **Play / Pause** : Toggle Play and Pause when applicable ( Animation )
-        * **Frame Forward** : When paused increment one frame forward
-        * **Slideshow** : Toggle slideshow of images inside directory
-    * **Grid Context** : Grid context options
-        * **Bookmark List** : List of Bookmarked directorys
-        * **Bookmark Button** : Boomark options
-            * **LMB ( Click )** : Go to active bookmark
-            * **LMB ( Press )** : Bookmark menu
-                * **Bookmark Save** : Save active directory as a bookmark
-                * **Bookmark Delete** : Delete active bookmark from the list
-    * **Reference Context** : Reference context options
-        * **Label Text** : Text shown
-        * **Label Font** : Letter font
-        * **Label Letter** : Letter size
-        * **Label Pen Color** : Letter color
-        * **Label Bg Color** : Background color
 * **Progress** : Operation progress
 * **Slider** : Horizontal slider for index ( Preview, Grid )
 * **Mode** : Select mode to display
@@ -48,12 +29,6 @@ After instalation the docker will present itself empty. Connect Imagine Board to
     * **[Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode_Grid)** : Displays images in a grid fashion
     * **[Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode_Reference)** : Collection of images in a mood board
 * **Icons** : Mode specific functions
-    * **Folder** : Directory options ( Preview, Grid )
-        * **LMB ( Click )** : Opens dialog to select a directory
-        * **LMB ( Press)** : Opens menu to move into a nearby directory
-    * **Lock** : Locks active board ( Reference )
-    * **Color Picker** : Toggle color picker
-    * **Context** : Toggle context view
 * **Search** : Filter results using keywords, after the word "not" keywords are subtractive to the search. Auto complete uses the keywords on the Keyenter list ( Preview, Grid )
 * **Number** : Numerical values for index
 * **Settings** : Opens the settings dialog
