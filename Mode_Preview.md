@@ -105,3 +105,8 @@ Preview mode options.
     * **LMB ( Press )** : Open menu to change into a nearby folder
 * **Color Picker** : Toggle color picker
 * **Context Menu** : Toggle preview control interface
+
+# Settings
+
+Check [Tab Display](https://github.com/EyeOdin/imagine_board/wiki/Tab_Display) in the Settings.
+
