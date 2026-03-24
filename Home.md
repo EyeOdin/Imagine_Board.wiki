@@ -3,41 +3,64 @@
 Imagine Board displays and organizes images to inspire the imagination.
 
 <br/>
+<br/>
 
 # Interface Installed
 
-After instalation the docker will present itself empty. Connect to image sources to display.
+After instalation the docker will present itself empty. Connect Imagine Board to an image source for display.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_a.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_preview_startup.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_grid_startup.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_reference_startup.png)
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_grid_a.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_reference_a.png)
+<br/>
+<br/>
 
 # Interface
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_interface.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_menu.png)
 
-* **Panel** : Graphical interface and Display
-* **Context** : Display context options
+* **Panel Display** : Graphical interface
+* **Context** : Context options
+    * **Preview Context** : Preview context options
+        * **Slider** : Cycle through multiple images inside a single file ( Animation, Compressed )
+        * **Frame Back** : When paused increment one frame back
+        * **Play / Pause** : Toggle Play and Pause when applicable ( Animation )
+        * **Frame Forward** : When paused increment one frame forward
+        * **Slideshow** : Toggle slideshow of images inside directory
+    * **Grid Context** : Grid context options
+        * **Bookmark List** : List of Bookmarked directorys
+        * **Bookmark Button** : Boomark options
+            * **LMB ( Click )** : Go to active bookmark
+            * **LMB ( Press )** : Bookmark menu
+                * **Bookmark Save** : Save active directory as a bookmark
+                * **Bookmark Delete** : Delete active bookmark from the list
+    * **Reference Context** : Reference context options
+        * **Label Text** : Text shown
+        * **Label Font** : Letter font
+        * **Label Letter** : Letter size
+        * **Label Pen Color** : Letter color
+        * **Label Bg Color** : Background color
 * **Progress** : Operation progress
-* **Slider** : Horizontal slider for index selection
-* **Mode** : Select mode to display ( Click, Wheel )
-    * **[Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode_Preview)** : Displays an image with the best resolution possible
-    * **[Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode_Grid)** : Arrages images in a folder on a grid fashion
-    * **[Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode_Reference)** : Collection of images in a mood board from various sources
+* **Slider** : Horizontal slider for index ( Preview, Grid )
+* **Mode** : Select mode to display
+    * **[Preview](https://github.com/EyeOdin/imagine_board/wiki/Mode_Preview)** : Displays a single image
+    * **[Grid](https://github.com/EyeOdin/imagine_board/wiki/Mode_Grid)** : Displays images in a grid fashion
+    * **[Reference](https://github.com/EyeOdin/imagine_board/wiki/Mode_Reference)** : Collection of images in a mood board
 * **Icons** : Mode specific functions
-* **Search** : Filter results using keywords ( after the word "not" keywords are negative for the search )
-* **Number** : Numerical values
-    * **Preview / Grid** : Index and Amount
-    * **Reference** : Selected and Amount
+    * **Folder** : Directory options ( Preview, Grid )
+        * **LMB ( Click )** : Opens dialog to select a directory
+        * **LMB ( Press)** : Opens menu to move into a nearby directory
+    * **Lock** : Locks active board ( Reference )
+    * **Color Picker** : Toggle color picker
+    * **Context** : Toggle context view
+* **Search** : Filter results using keywords, after the word "not" keywords are subtractive to the search. Auto complete uses the keywords on the Keyenter list ( Preview, Grid )
+* **Number** : Numerical values for index
 * **Settings** : Opens the settings dialog
-
-<br/>
 
 # Settings Tabs
 
-Various options that affect Imagine Board and others.
+![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_tab_display.png)
 
 * **[Tab Display](https://github.com/EyeOdin/imagine_board/wiki/Tab_Display)** : Display options for each mode
 * **[Tab Keyenter](https://github.com/EyeOdin/imagine_board/wiki/Tab_Keyenter)** : Keyenter script
@@ -48,13 +71,13 @@ Various options that affect Imagine Board and others.
 * **[License](https://github.com/EyeOdin/imagine_board/blob/main/LICENSE)** : Link to the license
 
 <br/>
+<br/>
 
 # Color Picker
 
-When using the **Color Picker** Imagine Board will send the color directly into [Pigment.O](https://github.com/EyeOdin/Pigment.O) for color managment and will be marked as **Picker [P]**.
-However if the plugin is not present on the system it sends the color information in RGB color space only into Krita and will be marked as **Picker [RGB]**.
-The color picker adds the hex6 code to the clipboard automatically.
+When using the **Color Picker** Imagine Board will send the color directly into [Pigment.O](https://github.com/EyeOdin/Pigment.O) for color managment and will be marked as **Picker [P]**. However if the plugin is not present on the system it sends the color information in SRGB color space into Krita and will be marked as **Picker [SRGB]**. The color picker adds the hex6 code to the clipboard automatically.
 
+<br/>
 <br/>
 
 # Supported File Formats
@@ -112,4 +135,4 @@ Animation
 
 Compressed
 * zip
-* zip2 ( fail safe )
+* zip2 ( fail safe extension for when Reorder script fails to close the zip )
