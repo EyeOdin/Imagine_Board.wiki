@@ -116,3 +116,9 @@ Reference creates from boards from various sources unlike Preview and Grid that 
 * **Context Menu** : Toggle reference control interface
 
 <br/>
+<br/>
+
+# Settings
+
+Check [Tab Display](https://github.com/EyeOdin/imagine_board/wiki/Tab_Display) in the Settings.
+
