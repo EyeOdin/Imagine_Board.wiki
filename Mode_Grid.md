@@ -2,6 +2,8 @@
 
 This mode displays multiple images in the most efficient way possible for the available space. Preview and Grid mode are connected.
 
+# Display
+
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_grid_image.png)
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_grid_directory.png)
 ![Picture](https://raw.githubusercontent.com/EyeOdin/imagine_board/master/imagine_board/PREVIEWS/ib_grid_compressed.png)
