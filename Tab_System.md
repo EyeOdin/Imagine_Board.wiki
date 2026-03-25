@@ -12,6 +12,6 @@ System options.
 
 # Options
 
-* **Transparent Docker** : Toggle Transparency while floating
-* **Insert Original Size** : Toggle insert to use the original file size instead of scalling to the active document size
-* **Pixelart** : Display images with "Nearest Neighbor" scalling filter for pixelart ( Preview, Reference )
+* **Transparent Docker** : Toggle Transparency docker while floating
+* **Original Size** : Toggle insert to use the original file size
+* **Pixelart** : Display images with "Nearest Neighbor" scaling for pixelart ( Preview, Reference )
